@@ -1,0 +1,1213 @@
+staff_id,family_name,given_name,name_native,preferred_english_name,former_family_name,date_of_birth,department_code,staff_type,start_date,end_date,orcid,email
+S00001,Luo,Jia,罗嘉,,,1976-09-26,LAN,academic,2014-01-05,,0000-0000-8814-2804,jia.luo1@hvu.example
+S00002,Wang,Kaixia,王凯霞,,,1972-08-05,LAN,academic,2017-08-31,2026-08-01,,kaixia.wang2@hvu.example
+S00003,Choi,Jihoon,,,,1970-03-18,CSC,academic,2014-10-22,,,jihoon.choi3@hvu.example
+S00004,Xu,Zixin,许子欣,,,1961-10-17,PHY,academic,2012-02-11,,0000-0000-5639-0045,zixin.xu4@hvu.example
+S00005,O'Brien,Sarah,,,,1967-10-03,EDU,academic,2018-06-30,2020-12-11,,sarah.obrien5@hvu.example
+S00006,Liu,Guowen,刘国文,,,1970-09-07,ECO,academic,2019-08-31,,,guowen.liu6@hvu.example
+S00007,Martin,Isabel A,,,,1968-10-23,MTH,academic,2007-03-20,,,isabel.martin7@hvu.example
+S00008,Zou,Xia,邹霞,Grace,,1964-03-25,ADM,professional,2009-06-28,2026-05-13,,xia.zou8@hvu.example
+S00009,Tran,Thi Thuy,Trần Thị Thủy,,,1978-04-16,ADM,professional,2018-01-15,,,thuy.tran9@hvu.example
+S00010,Smith,William,,,,1988-07-05,CHM,academic,2020-04-16,,0000-0000-1876-6240,william.smith10@hvu.example
+S00011,Zhu,Fang,朱芳,,,1988-10-20,LAN,academic,2026-05-19,,0000-0000-3226-989X,fang.zhu11@hvu.example
+S00012,Ngai,Ching Keung,魏静强,,,1986-11-08,ECO,professional,2006-12-30,,,ching.ngai12@hvu.example
+S00013,Wang,Hsin-ying,王欣颖,,,1977-03-12,PHY,academic,2019-03-12,2021-03-28,0000-0000-1687-8599,hsin.wang13@hvu.example
+S00014,Kang,Seo-yeon,,,,1996-12-29,CHM,academic,2006-02-26,,,seo.kang14@hvu.example
+S00015,Lindqvist,Victor D,,,,1986-05-16,ECO,academic,2011-05-22,,,victor.lindqvist15@hvu.example
+S00016,Lin,Yi,林怡,Kevin,,1991-01-09,ENG,academic,2009-02-12,,,yi.lin16@hvu.example
+S00017,Lindqvist,Alexander,,,,1987-05-20,BIO,academic,2015-01-31,,0000-0000-4562-7369,alexander.lindqvist17@hvu.example
+S00018,Lin,Ping,林平,,,1967-02-23,CSC,academic,2013-05-25,,0000-0000-8922-9362,ping.lin18@hvu.example
+S00019,Yang,Xiahui,杨霞慧,,,1992-03-30,EDU,academic,2013-09-23,,0000-0000-3702-4832,xiahui.yang19@hvu.example
+S00020,Edwards,Anna L,,,,1978-01-01,BIO,academic,2018-09-17,,,anna.edwards20@hvu.example
+S00021,Luo,Xiaopeng,罗晓鹏,,,1975-06-06,MTH,academic,2019-09-19,,,xiaopeng.luo21@hvu.example
+S00022,Liao,Yangxin,廖洋欣,,,1961-06-15,CHM,academic,2021-11-01,,0000-0000-6725-0099,yangxin.liao22@hvu.example
+S00023,Walker,Amelia D,,,,1979-08-05,MTH,professional,2020-09-11,,,amelia.walker23@hvu.example
+S00024,Tong,Ka Ka,唐家嘉,,,1958-04-20,ECO,academic,2021-08-06,,,ka.tong24@hvu.example
+S00025,Lindqvist,David D,,,,1961-08-15,CSC,academic,2015-11-19,,0000-0000-8210-2844,david.lindqvist25@hvu.example
+S00026,Deng,Dansi,邓丹思,,,1989-12-13,MTH,academic,2020-01-12,,0000-0000-5891-229X,dansi.deng26@hvu.example
+S00027,Kwok,Hiu Ting,郭晓婷,,,1963-11-21,ECO,academic,2022-07-24,2024-03-08,,hiu.kwok27@hvu.example
+S00028,Thompson,Lucas M,,,,1962-09-05,PHY,academic,2009-10-03,,,lucas.thompson28@hvu.example
+S00029,Brown,Nadia R,,,,1977-06-20,LAN,academic,2023-10-05,,0000-0000-4199-556X,nadia.brown29@hvu.example
+S00030,Cho,Ha-eun,,,,1986-07-27,ADM,professional,2012-10-17,,,ha.cho30@hvu.example
+S00031,Quinn,Robert L,,,,1963-04-17,LAN,academic,2014-03-02,,,robert.quinn31@hvu.example
+S00032,Kang,Mi-rae,,,,1964-01-27,PHY,academic,2014-04-24,,0000-0000-0070-6805,mi.kang32@hvu.example
+S00033,Duong,Van Thao,Dương Văn Thảo,,,1992-12-21,PHY,academic,2017-09-27,,,thao.duong33@hvu.example
+S00034,Song,Fang,宋芳,,,1983-09-09,CSC,academic,2019-02-13,2026-07-08,0000-0000-7361-6077,fang.song34@hvu.example
+S00035,Hoang,Hoang Dung,Hoàng Hoàng Dũng,,,1964-10-16,ADM,professional,2020-05-06,,,dung.hoang35@hvu.example
+S00036,Smith,Marco,,,,1958-04-13,MED,academic,2024-07-07,,,marco.smith36@hvu.example
+S00037,Thompson,David,,,,1994-07-11,EDU,academic,2006-01-06,,,david.thompson37@hvu.example
+S00038,Hui,Ho Kwok,许浩国,,,1984-03-26,MTH,professional,2006-04-18,,,ho.hui38@hvu.example
+S00039,Nguyen,Huu Anh,Nguyễn Hữu Anh,,,1961-03-22,CSC,academic,2020-06-01,,0000-0000-6878-9002,anh.nguyen39@hvu.example
+S00040,Bennett,Helen,,,,1963-08-15,PHY,academic,2018-08-05,2024-05-19,0000-0000-2957-8085,helen.bennett40@hvu.example
+S00041,Kang,Jae-won,,,,1981-01-01,ENG,academic,2005-01-05,,,jae.kang41@hvu.example
+S00042,Pearce,David,,,,1985-01-29,MED,academic,2005-05-02,,,david.pearce42@hvu.example
+S00043,Park,Bo-ra,,,,1959-10-05,LAN,professional,2020-12-08,,,bo.park43@hvu.example
+S00044,Dimitrov,William,,,,1981-12-31,BIO,academic,2012-02-18,,0000-0000-5471-6750,william.dimitrov44@hvu.example
+S00045,Li,Zhining,黎志宁,,,1978-04-12,EDU,academic,2021-02-24,,,zhining.li45@hvu.example
+S00046,Sung,Sze Kwok,宋思国,,,1979-12-27,ADM,professional,2005-10-09,,,sze.sung46@hvu.example
+S00047,Brown,Julia,,,,1979-03-06,EDU,professional,2018-03-24,,,julia.brown47@hvu.example
+S00048,Kowalski,Lucy A,,,,1979-09-18,EDU,academic,2024-10-04,,0000-0000-3887-6041,lucy.kowalski48@hvu.example
+S00049,Evans,Fiona S,,,,1964-04-07,CSC,professional,2014-02-09,2015-10-31,,fiona.evans49@hvu.example
+S00050,Cai,Zi,蔡子,,,1991-12-10,MTH,academic,2017-05-04,,0000-0000-7742-0880,zi.cai50@hvu.example
+S00051,Nguyen,Van Hai,Nguyễn Văn Hải,,,1985-04-06,BIO,academic,2005-03-17,,,hai.nguyen51@hvu.example
+S00052,Hughes,Helen,,,,1960-07-18,LAN,academic,2023-05-08,,,helen.hughes52@hvu.example
+S00053,Nguyen,Van Linh,Nguyễn Văn Linh,,,1971-08-08,EDU,academic,2008-03-11,,,linh.nguyen53@hvu.example
+S00054,Hall,Christopher E,,,,1972-12-03,CSC,academic,2006-03-18,,0000-0000-3239-8552,christopher.hall54@hvu.example
+S00055,Yoon,Seoyeon,,,,1965-05-05,PHY,academic,2017-01-02,,0000-0000-4184-6871,seoyeon.yoon55@hvu.example
+S00056,Chou,Yu-hsuan,周宇轩,Joyce,,1958-05-09,MTH,academic,2018-06-02,,,yu.chou56@hvu.example
+S00057,Tin,Sze Long,田诗朗,,,1973-06-11,ECO,academic,2025-01-10,,,sze.tin57@hvu.example
+S00058,Yuan,Zining,袁子宁,,,1977-04-17,ADM,professional,2023-01-06,2024-12-01,,zining.yuan58@hvu.example
+S00059,Chen,Xinlei,陈欣磊,,,1991-05-16,CSC,academic,2012-10-20,,0000-0000-6921-7460,xinlei.chen59@hvu.example
+S00060,Peng,Kuo-lung,彭国龙,Karen,,1969-09-01,ECO,professional,2013-07-07,,,kuo.peng60@hvu.example
+S00061,Hu,Chia-ming,胡嘉明,,,1970-07-16,BIO,professional,2025-08-26,,,chia.hu61@hvu.example
+S00062,Schmidt,Rachel C,,,,1968-01-02,MTH,academic,2021-01-23,,0000-0000-9622-0833,rachel.schmidt62@hvu.example
+S00063,Wang,Lan-hua,王兰华,Vincent,,1969-10-10,LAN,academic,2020-10-14,,0000-0000-7788-7405,lan.wang63@hvu.example
+S00064,Feng,Ming-li,冯明丽,,,1976-02-03,MTH,academic,2025-05-27,,0000-0000-0849-5993,ming.feng64@hvu.example
+S00065,Mercer,Robert,,,,1993-09-26,ADM,professional,2024-09-07,2025-06-13,,robert.mercer65@hvu.example
+S00066,Thompson,Christopher L,,,,1996-03-30,BIO,academic,2017-07-18,2025-02-02,0000-0000-0396-4551,christopher.thompson66@hvu.example
+S00067,Cheung,Tin Man,张天文,Eric,,1980-11-24,MED,professional,2023-04-30,,,tin.cheung67@hvu.example
+S00068,Robinson,Victor,,,,1961-01-05,ENG,academic,2007-12-05,2015-08-25,,victor.robinson68@hvu.example
+S00069,Yiu,Ho Lai,姚浩丽,,,1967-10-27,CSC,academic,2007-12-13,,,ho.yiu69@hvu.example
+S00070,Edwards,Stefan,,,,1987-08-04,CHM,academic,2015-03-16,,0000-0000-5319-8912,stefan.edwards70@hvu.example
+S00071,Lewis,Anna,,,,1989-04-12,LAN,academic,2019-05-26,,0000-0000-9394-7033,anna.lewis71@hvu.example
+S00072,Quinn,Anna,,,,1991-10-16,CSC,academic,2015-10-30,,,anna.quinn72@hvu.example
+S00073,Chao,Yung-k'ai,赵勇凯,,,1984-11-20,CHM,academic,2016-08-03,,0000-0000-3354-6529,yung.chao73@hvu.example
+S00074,Vu,Hoang Long,Vũ Hoàng Long,,,1996-12-13,BIO,academic,2012-06-04,,0000-0000-9030-0816,long.vu74@hvu.example
+S00075,Taylor,Fiona S,,,,1974-01-16,CSC,academic,2025-06-12,,,fiona.taylor75@hvu.example
+S00076,Łukasik,Lucas S,,,,1961-06-06,CSC,professional,2022-12-12,,,lucas.ukasik76@hvu.example
+S00077,Schmidt,Julia,,,,1972-12-06,MED,academic,2011-07-19,,0000-0000-9932-0004,julia.schmidt77@hvu.example
+S00078,Wang,Ch'ao-yu,王超雨,Kevin,,1959-05-29,ADM,professional,2008-03-20,,,chao.wang78@hvu.example
+S00079,Petrov,Richard,,,,1981-12-29,CHM,academic,2007-12-28,,0000-0000-6589-8940,richard.petrov79@hvu.example
+S00080,Tong,Ming Po,唐明宝,Joyce,,1993-04-15,ENG,academic,2021-06-26,,,ming.tong80@hvu.example
+S00081,Wu,Qiangna,吴强娜,,,1973-12-08,CSC,academic,2012-11-16,,0000-0000-9843-2020,qiangna.wu81@hvu.example
+S00082,Yao,Leikai,姚磊凯,,,1980-09-12,CSC,academic,2009-11-13,,0000-0000-3589-8974,leikai.yao82@hvu.example
+S00083,Chiu,Man Hoi,赵敏海,,,1967-01-25,LAN,academic,2006-01-27,,0000-0000-8206-7348,man.chiu83@hvu.example
+S00084,Hughes,Henrik B,,,,1970-05-06,BIO,academic,2013-09-16,,0000-0000-1188-4500,henrik.hughes84@hvu.example
+S00085,Wang,Qiangxiu,王强秀,,,1967-11-18,MTH,academic,2024-12-25,,,qiangxiu.wang85@hvu.example
+S00086,Laurent,Andrew B,,,,1968-10-02,CSC,academic,2013-12-19,,,andrew.laurent86@hvu.example
+S00087,Lee,Yiu Chun,李耀振,,,1989-11-10,EDU,professional,2010-08-08,,,yiu.lee87@hvu.example
+S00088,Li,Jie,李杰,,,1975-02-20,EDU,academic,2018-01-30,,,jie.li88@hvu.example
+S00089,Liang,Chieh-t'ao,梁杰涛,,,1961-08-12,MED,academic,2015-01-04,,0000-0000-8233-4143,chieh.liang89@hvu.example
+S00090,Xu,Qichen,徐琪晨,,,1994-07-20,ADM,professional,2018-08-09,,,qichen.xu90@hvu.example
+S00091,Wang,Weichao,王伟超,,,1984-03-15,EDU,academic,2019-10-23,,,weichao.wang91@hvu.example
+S00092,Dubois,Isabel,,,,1974-02-03,CSC,academic,2013-06-11,,0000-0000-8228-5150,isabel.dubois92@hvu.example
+S00093,Chen,Qiangxia,陈强霞,,,1967-10-21,ECO,academic,2009-07-06,2014-08-30,0000-0000-8206-6767,qiangxia.chen93@hvu.example
+S00094,Lai,Guodan,赖国丹,,,1960-06-17,MED,professional,2006-09-08,,,guodan.lai94@hvu.example
+S00095,Lindqvist,Ingrid,,,,1987-06-07,MTH,academic,2025-02-23,2026-08-02,,ingrid.lindqvist95@hvu.example
+S00096,Lau,Man Ming,刘敏明,,,1964-11-09,BIO,academic,2014-11-06,,,man.lau96@hvu.example
+S00097,Young,Fiona,,,,1984-06-23,ENG,academic,2016-03-19,,0000-0000-9267-8580,fiona.young0@hvu.example
+S00098,Green,Mark,,,,1977-09-26,MED,academic,2005-01-23,2019-11-27,0000-0000-9044-0034,mark.green1@hvu.example
+S00099,Nguyen,Huu Minh,Nguyễn Hữu Minh,,,1962-02-10,CSC,academic,2022-10-22,,0000-0000-1257-4715,minh.nguyen2@hvu.example
+S00100,Fischer,Lucy A,,,,1989-02-17,ENG,professional,2012-12-16,,,lucy.fischer3@hvu.example
+S00101,Murphy,Emma R,,,,1988-06-27,BIO,academic,2016-05-19,,0000-0000-5849-8391,emma.murphy4@hvu.example
+S00102,Chao,Yen-kang,赵燕刚,,,1991-08-16,CHM,academic,2019-10-19,,,yen.chao5@hvu.example
+S00103,Suen,Kin Ho,孙健浩,,,1965-03-26,MTH,academic,2022-03-03,,,kin.suen6@hvu.example
+S00104,Liu,Yun-min,刘云敏,,,1968-07-07,MED,academic,2012-11-17,,0000-0000-7439-9713,yun.liu7@hvu.example
+S00105,Wong,Siu Kwong,王小光,Raymond,,1986-02-18,ECO,academic,2014-11-29,,,siu.wong8@hvu.example
+S00106,Dubois,Elizabeth C,,,,1967-03-20,LAN,academic,2023-11-13,,,elizabeth.dubois9@hvu.example
+S00107,Fischer,Katherine A,,,,1992-12-10,EDU,academic,2005-10-08,,0000-0000-3221-8873,katherine.fischer10@hvu.example
+S00108,Evans,Helen,,,,1990-11-02,PHY,academic,2014-12-04,,,helen.evans11@hvu.example
+S00109,Wong,Ka Ho,王嘉浩,,,1972-09-03,BIO,academic,2021-02-25,,,ka.wong12@hvu.example
+S00110,Tran,Thi Bao,Trần Thị Bảo,,,1967-12-06,LAN,academic,2021-04-03,,0000-0000-5924-5150,bao.tran13@hvu.example
+S00111,Kim,Subin,,,,1994-08-21,ENG,academic,2010-05-30,2014-01-22,0000-0000-5806-2432,subin.kim14@hvu.example
+S00112,Nguyen,Quoc Trang,Nguyễn Quốc Trang,,,1960-06-29,PHY,academic,2011-05-09,,,trang.nguyen15@hvu.example
+S00113,Li,Minfei,李敏飞,,,1982-03-06,MED,academic,2014-12-07,,0000-0000-7176-9387,minfei.li16@hvu.example
+S00114,Nguyen,Thi Quang,Nguyễn Thị Quang,,,1973-06-28,EDU,academic,2020-12-29,,0000-0000-8279-6233,quang.nguyen17@hvu.example
+S00115,Law,Nga Ming,罗雅明,Tony,,1993-11-19,CSC,academic,2010-01-24,,,nga.law18@hvu.example
+S00116,Tong,Mei Chak,唐美泽,Ivan,,1969-07-14,MED,academic,2019-02-05,,,mei.tong19@hvu.example
+S00117,Ng,Yiu Ching,吴耀晴,Ada,,1978-01-01,MTH,academic,2017-12-31,,,yiu.ng20@hvu.example
+S00118,Wang,Ping,王平,,,1964-12-04,CSC,academic,2013-10-10,,0000-0000-5243-205X,ping.wang21@hvu.example
+S00119,Zhang,Ningna,张宁娜,,,1984-10-25,MED,academic,2023-06-16,2026-08-27,,ningna.zhang22@hvu.example
+S00120,Shin,Chan-wook,,,,1968-04-22,ECO,academic,2011-04-07,2018-11-15,,chan.shin23@hvu.example
+S00121,Kuo,Pin-i,郭斌怡,,,1990-06-01,BIO,professional,2024-06-11,,,pin.kuo24@hvu.example
+S00122,Petrov,Katherine,,,,1972-09-23,MED,academic,2011-10-31,,0000-0000-6176-9316,katherine.petrov25@hvu.example
+S00123,Tse,Ho Tsz,谢浩子,Vivian,,1964-01-18,CHM,academic,2023-02-05,,0000-0000-2322-4999,ho.tse26@hvu.example
+S00124,Whitfield,Claire,,,,1970-07-03,MTH,professional,2014-08-19,,,claire.whitfield27@hvu.example
+S00125,Lau,Yee Kwong,刘宜光,,,1987-11-10,LAN,academic,2010-01-28,,,yee.lau28@hvu.example
+S00126,Lai,Cheuk Ka,赖卓嘉,Raymond,,1970-02-13,ADM,professional,2013-05-31,,,cheuk.lai29@hvu.example
+S00127,Huang,Jiefei,黄杰飞,,,1991-07-02,CSC,academic,2025-10-13,,0000-0000-5026-7724,jiefei.huang30@hvu.example
+S00128,Wang,Hao,王浩,,,1959-06-12,MED,professional,2026-06-16,,,hao.wang31@hvu.example
+S00129,Lee,Han-yen,李涵艳,,,1980-08-10,CHM,professional,2020-08-17,,,han.lee32@hvu.example
+S00130,Martin,Rachel,,,,1994-04-30,PHY,academic,2018-03-03,2023-09-29,,rachel.martin33@hvu.example
+S00131,Song,Jiajia,宋嘉嘉,Sharon,,1977-03-05,CSC,academic,2025-04-09,,0000-0000-3561-8514,jiajia.song34@hvu.example
+S00132,Fletcher,Matthew,,,,1976-03-16,PHY,academic,2005-11-20,,0000-0000-8500-1862,matthew.fletcher35@hvu.example
+S00133,Bennett,Christopher M,,,,1977-01-16,MED,academic,2020-08-15,,,christopher.bennett36@hvu.example
+S00134,Janssen,Julia,,,,1964-05-05,ENG,academic,2023-01-05,,,julia.janssen37@hvu.example
+S00135,Lü,Yugang,吕宇刚,,,1983-04-10,ENG,academic,2006-08-21,,0000-0000-8493-1531,yugang.lu38@hvu.example
+S00136,Horvath,Daniel D,,,,1963-05-27,ECO,academic,2018-03-17,,0000-0000-1437-5461,daniel.horvath39@hvu.example
+S00137,Vo,Thi Vy,Võ Thị Vy,,,1958-01-21,MTH,academic,2025-01-26,,,vy.vo40@hvu.example
+S00138,Huang,Jia,黄嘉,,,1978-06-27,PHY,academic,2005-03-30,,,jia.huang41@hvu.example
+S00139,Doyle,Tobias,,,,1969-05-28,MED,academic,2006-05-26,,0000-0000-6289-0855,tobias.doyle42@hvu.example
+S00140,Ma,Ling Hoi,马玲海,Raymond,,1966-09-29,ECO,academic,2022-09-17,2023-06-22,0000-0000-4589-6702,ling.ma43@hvu.example
+S00141,Peng,Longjian,彭龙建,,,1967-08-27,MED,academic,2016-05-02,,,longjian.peng44@hvu.example
+S00142,Keane,Marco R,,,,1984-08-20,CSC,academic,2019-10-12,,0000-0000-7476-5875,marco.keane45@hvu.example
+S00143,Cheung,Ka Sze,张嘉思,,,1975-07-17,ENG,academic,2022-04-07,,,ka.cheung46@hvu.example
+S00144,Gao,Hua,高华,,,1969-02-25,BIO,academic,2006-01-27,,0000-0000-6892-4198,hua.gao47@hvu.example
+S00145,Sutherland,Mihcael,,,,1966-12-14,LAN,academic,2024-12-30,,0000-0000-1187-6711,michael.sutherland48@hvu.example
+S00146,Robinson,Andrew,,,,1963-11-24,EDU,academic,2015-03-26,,0000-0000-6275-7472,andrew.robinson49@hvu.example
+S00147,Yim,Hiu Chak,严晓泽,Kelvin,,1987-04-01,BIO,academic,2026-02-23,,,hiu.yim50@hvu.example
+S00148,Nguyen,Quoc Dung,Nguyễn Quốc Dũng,,,1971-12-26,BIO,academic,2019-09-02,,,dung.nguyen51@hvu.example
+S00149,Yao,Minxiu,姚敏秀,,,1965-11-19,ECO,academic,2014-07-30,,,minxiu.yao52@hvu.example
+S00150,Lo,T'ing-han,罗婷涵,,,1976-11-16,ENG,professional,2023-02-06,,,ting.lo53@hvu.example
+S00151,Tso,Wah Lai,曹华丽,,,1973-08-07,CSC,professional,2006-04-03,,,wah.tso54@hvu.example
+S00152,Nguyen,Hoang Lan,Nguyễn Hoàng Lan,,,1959-04-23,EDU,academic,2018-01-06,,0000-0000-5971-1131,lan.nguyen55@hvu.example
+S00153,Sit,Kwong Hiu,薛光晓,Jason,,1981-09-25,PHY,professional,2018-04-29,,,kwong.sit56@hvu.example
+S00154,Liu,Xia,刘霞,,,1961-01-02,PHY,academic,2013-02-16,,,xia.liu57@hvu.example
+S00155,Fang,Chih-pin,方志斌,,,1962-02-03,EDU,academic,2025-11-17,2026-09-19,,chih.fang58@hvu.example
+S00156,Eriksson,Helen A,,,,1973-04-16,PHY,academic,2018-12-26,,,helen.eriksson59@hvu.example
+S00157,Cheung,Ting Po,张婷宝,Karen,,1974-08-25,ADM,professional,2023-01-13,,,ting.cheung60@hvu.example
+S00158,Wong,Po Ling,黄宝玲,,,1992-11-21,ECO,academic,2009-12-30,,,po.wong61@hvu.example
+S00159,Murphy,Claire C,,,,1965-10-14,MED,academic,2025-06-26,,,claire.murphy62@hvu.example
+S00160,Cao,Yangting,曹洋婷,,,1979-10-20,ADM,professional,2010-05-01,,,yangting.cao63@hvu.example
+S00161,Lee,P'ing-tzu,李平梓,Ivan,,1963-11-16,BIO,academic,2013-12-19,,0000-0000-6676-2455,ping.lee64@hvu.example
+S00162,Young,Patrick,,,,1977-11-08,BIO,academic,2019-02-09,,,patrick.young65@hvu.example
+S00163,Quinn,Lucy,,,,1979-09-05,CSC,academic,2005-08-09,,,lucy.quinn66@hvu.example
+S00164,O'Brien,Emma D,,,,1964-09-19,PHY,academic,2019-02-02,,,emma.obrien67@hvu.example
+S00165,Martin,Isabel,,,,1969-04-02,CHM,academic,2022-05-16,,0000-0000-0457-1223,isabel.martin68@hvu.example
+S00166,Vaughan,Oliver,,,,1969-01-04,EDU,academic,2017-02-04,,0000-0000-0061-269X,oliver.vaughan69@hvu.example
+S00167,Han,Minjun,,,,1961-07-18,CSC,academic,2020-07-19,,0000-0000-8090-3250,minjun.han70@hvu.example
+S00168,Lai,Yan,赖艳,,,1994-08-27,EDU,academic,2025-11-14,,0000-0000-0008-3820,yan.lai71@hvu.example
+S00169,Wu,Yanyu,吴艳雨,,,1960-07-16,MED,academic,2025-11-11,2026-07-28,,yanyu.wu72@hvu.example
+S00170,Yoon,Kyung-soo,,,,1962-05-18,ADM,professional,2025-11-08,,,kyung.yoon73@hvu.example
+S00171,Keane,Hannah,,,,1977-06-14,ECO,academic,2009-04-17,2020-08-24,0000-0000-0386-1843,hannah.keane74@hvu.example
+S00172,Tsui,Ching Po,崔静宝,,,1994-01-28,CHM,academic,2011-05-01,,,ching.tsui75@hvu.example
+S00173,Ma,Chih-ssu,马志思,,,1958-05-06,ADM,professional,2009-10-07,,,chih.ma76@hvu.example
+S00174,Phan,Ngoc Ha,Phan Ngọc Hà,,,1959-08-27,PHY,academic,2012-04-05,,,ha.phan77@hvu.example
+S00175,Lee,Chun-na,李俊娜,,,1963-10-19,BIO,academic,2020-12-08,,,chun.lee78@hvu.example
+S00176,Sun,Minghua,孙明华,,,1993-06-12,CHM,academic,2013-06-09,,,minghua.sun79@hvu.example
+S00177,Jiang,Minming,江敏明,,,1963-08-21,CSC,professional,2025-12-08,,,minming.jiang80@hvu.example
+S00178,Chan,Kin Nga,陈健雅,,,1996-01-04,ECO,academic,2019-03-02,,0000-0000-7039-5141,kin.chan81@hvu.example
+S00179,Shin,Seung-hyun,,,,1973-08-02,CHM,academic,2013-09-30,,0000-0000-8976-367X,seung.shin82@hvu.example
+S00180,Wilson,Sophie,,,,1986-09-13,CHM,professional,2009-09-30,,,sophie.wilson83@hvu.example
+S00181,Nguyen,Van Minh,Nguyễn Văn Minh,,,1974-10-16,ENG,academic,2023-12-04,,0000-0000-1929-3262,minh.nguyen84@hvu.example
+S00182,Ting,Hui-hsia,丁慧霞,,,1996-09-28,ENG,academic,2019-01-17,,,hui.ting85@hvu.example
+S00183,Hon,Ching Kam,韩晴锦,,,1983-08-19,EDU,academic,2024-03-02,,0000-0000-2049-2429,ching.hon86@hvu.example
+S00184,Osborne,Julia,,,,1971-12-20,MED,academic,2009-12-22,,0000-0000-6760-7238,julia.osborne87@hvu.example
+S00185,Sung,Ming Yan,宋明欣,Ada,,1960-10-18,MED,academic,2015-02-08,,,ming.sung88@hvu.example
+S00186,Jensen,Stefan,,,,1966-10-26,BIO,academic,2017-05-19,,,stefan.jensen89@hvu.example
+S00187,Vu,Quoc Long,Vũ Quốc Long,,,1981-01-24,ADM,professional,2011-05-01,,,long.vu90@hvu.example
+S00188,Łukasik,Lucas,,,,1991-03-02,CSC,academic,2011-12-20,,,lucas.ukasik91@hvu.example
+S00189,Le,Quoc Minh,Lê Quốc Minh,,,1986-01-28,ADM,professional,2016-08-21,,,minh.le92@hvu.example
+S00190,Ng,Tak Mei,吴德美,Kevin,,1965-05-25,EDU,academic,2022-09-16,2026-04-24,0000-0000-1215-4905,tak.ng93@hvu.example
+S00191,Rossi,Henrik,,,,1993-12-28,CSC,academic,2011-12-05,,,henrik.rossi94@hvu.example
+S00192,Li,Taoting,李涛婷,,,1961-06-24,MED,professional,2007-10-11,2015-09-16,,taoting.li95@hvu.example
+S00193,Nguyen,Huu Huong,Nguyễn Hữu Hương,,,1964-09-19,BIO,academic,2010-10-29,2016-12-26,,huong.nguyen96@hvu.example
+S00194,Anderson,Jennifer,,,,1964-05-07,LAN,academic,2010-02-17,,0000-0000-6788-4657,jennifer.anderson0@hvu.example
+S00195,Yang,Peng,杨鹏,,,1959-02-06,MTH,academic,2021-06-04,,0000-0000-1307-8035,peng.yang1@hvu.example
+S00196,Han,Yupeng,韩宇鹏,,,1987-01-18,PHY,professional,2020-10-23,,,yupeng.han2@hvu.example
+S00197,Peng,Lihui,彭丽慧,Eric,,1974-04-20,LAN,professional,2024-01-23,,,lihui.peng3@hvu.example
+S00198,Nolan,Simon A,,,,1966-08-01,ENG,academic,2021-10-14,,0000-0000-2654-2183,simon.nolan4@hvu.example
+S00199,Chiu,Cheuk Yan,赵卓欣,Raymond,,1966-05-22,MED,academic,2020-09-10,,,cheuk.chiu5@hvu.example
+S00200,Li,Taoning,李涛宁,,,1974-05-09,CSC,academic,2016-02-22,,,taoning.li6@hvu.example
+S00201,Schmidt,Lucas L,,,,1990-09-23,CSC,academic,2005-07-05,,,lucas.schmidt7@hvu.example
+S00202,Han,Yong,韩勇,,,1970-10-31,CSC,academic,2019-09-11,,,yong.han8@hvu.example
+S00203,Łukasik,Thomas,,,,1974-07-27,MED,academic,2015-11-01,,0000-0000-0692-8062,thomas.ukasik9@hvu.example
+S00204,Pearce,Mark,,,,1989-06-19,MED,academic,2020-12-02,,0000-0000-9520-839X,mark.pearce10@hvu.example
+S00205,Li,Fangzi,李芳子,,,1983-03-16,MTH,professional,2021-09-14,,,fangzi.li11@hvu.example
+S00206,Murphy,Robert S,,,,1974-11-08,LAN,academic,2009-07-21,,,robert.murphy12@hvu.example
+S00207,Zhou,Yangying,周洋英,,,1981-04-08,BIO,professional,2018-05-08,,,yangying.zhou13@hvu.example
+S00208,Murphy,Sophie,,,,1990-04-28,CSC,academic,2020-01-24,,,sophie.murphy14@hvu.example
+S00209,Nguyen,Van Bao,Nguyễn Văn Bảo,,,1967-03-30,LAN,academic,2012-01-28,,,bao.nguyen15@hvu.example
+S00210,Edwards,Lucy S,,,,1977-11-28,CSC,professional,2016-07-27,,,lucy.edwards16@hvu.example
+S00211,Clarke,Matthew J,,,,1984-01-13,LAN,professional,2009-09-07,,,matthew.clarke17@hvu.example
+S00212,Robinson,Andrew B,,,,1992-01-30,ENG,academic,2015-06-08,,,andrew.robinson18@hvu.example
+S00213,Zhou,Yunhai,周云海,,,1969-07-22,ENG,academic,2016-12-05,,0000-0000-9437-5575,yunhai.zhou19@hvu.example
+S00214,Zhuang,Xiujian,庄秀建,,,1981-05-31,CSC,academic,2024-09-28,,,xiujian.zhuang20@hvu.example
+S00215,Wang,Yun,王云,,,1980-04-09,PHY,academic,2013-05-15,,,yun.wang21@hvu.example
+S00216,Novak,Ingrid,,,,1962-04-09,EDU,academic,2023-10-12,,0000-0000-7349-4348,ingrid.novak22@hvu.example
+S00217,Lewis,Amelia,,,,1961-10-30,CHM,academic,2006-09-19,,,amelia.lewis23@hvu.example
+S00218,Thompson,Thomas J,,,,1977-08-25,PHY,academic,2015-01-01,,0000-0000-0740-1078,thomas.thompson24@hvu.example
+S00219,Martin,Fiona S,,,,1971-03-01,CSC,professional,2016-03-07,,,fiona.martin25@hvu.example
+S00220,Xie,Haixin,谢海欣,,,1994-02-09,ENG,academic,2022-01-28,2025-03-07,0000-0000-8292-4792,haixin.xie26@hvu.example
+S00221,Dubois,Christopher D,,,,1991-08-11,ECO,academic,2016-04-16,2023-06-29,,christopher.dubois27@hvu.example
+S00222,Liu,Feiguo,刘飞国,Kevin,,1972-02-25,ENG,professional,2008-12-28,,,feiguo.liu28@hvu.example
+S00223,Lai,Ming,赖明,,,1962-09-19,PHY,academic,2023-10-16,,0000-0000-6220-5336,ming.lai29@hvu.example
+S00224,Li,Lifang,李丽芳,Alan,,1982-03-06,ENG,professional,2018-08-28,,,lifang.li30@hvu.example
+S00225,Yang,Pin-ch'en,杨斌晨,Vincent,,1980-02-15,ECO,academic,2021-08-03,,,pin.yang31@hvu.example
+S00226,Zhang,Fangping,张芳平,,,1966-06-08,CHM,academic,2018-08-16,,,fangping.zhang32@hvu.example
+S00227,Ching,Wing Tak,程永德,,,1968-08-12,MTH,academic,2009-08-30,,,wing.ching33@hvu.example
+S00228,Kaur,Claire,,,,1964-02-13,ECO,professional,2018-08-28,,,claire.kaur34@hvu.example
+S00229,Lee,Ming Long,李明朗,,,1971-01-09,CHM,academic,2012-02-26,,0000-0000-2038-4671,ming.lee35@hvu.example
+S00230,Chan,Kwok Hiu,陈国晓,,,1975-12-09,LAN,professional,2006-12-13,,,kwok.chan36@hvu.example
+S00231,Turner,Marco E,,,,1983-06-25,ENG,academic,2024-03-08,,0000-0000-5491-0270,marco.turner37@hvu.example
+S00232,Pearce,Marco J,,,,1995-01-31,MTH,academic,2021-02-06,,0000-0000-6752-7617,marco.pearce38@hvu.example
+S00233,To,Mei Hiu,杜美晓,,,1981-12-25,ENG,academic,2005-09-26,2010-11-21,0000-0000-3544-3734,mei.to39@hvu.example
+S00234,Lee,Chak Kin,李泽健,,,1967-09-04,MED,academic,2016-08-16,,0000-0000-9857-7633,chak.lee40@hvu.example
+S00235,Taylor,Victor J,,,,1959-07-16,ECO,academic,2023-12-21,2025-01-05,0000-0000-1070-4328,victor.taylor41@hvu.example
+S00236,Fan,Danying,范丹英,,,1970-07-31,PHY,academic,2009-10-15,,,danying.fan42@hvu.example
+S00237,Nguyen,Van Hung,Nguyễn Văn Hùng,,,1963-03-06,MED,academic,2019-11-14,,,hung.nguyen43@hvu.example
+S00238,Yang,Fangsi,杨芳思,,,1960-05-11,EDU,professional,2012-03-22,,,fangsi.yang44@hvu.example
+S00239,Poon,Ting Kwok,潘婷国,,,1969-07-29,ENG,academic,2020-06-04,,,ting.poon45@hvu.example
+S00240,Lee,Chun-hsiao,李军晓,Joyce,,1995-07-18,MTH,academic,2026-01-22,,,chun.lee46@hvu.example
+S00241,Cheng,Ting Sze,郑婷思,,,1967-05-19,CSC,academic,2019-03-29,2021-09-15,0000-0000-9019-1429,ting.cheng47@hvu.example
+S00242,Hartley,Elizabeth,,,,1978-04-01,ADM,professional,2013-07-18,,,elizabeth.hartley48@hvu.example
+S00243,Anderson,Christopher C,,,,1960-10-24,CHM,professional,2013-06-12,,,christopher.anderson49@hvu.example
+S00244,Huang,Haifei,黄海飞,,,1979-08-20,EDU,academic,2009-05-01,,0000-0000-3072-5089,haifei.huang50@hvu.example
+S00245,Wong,Siu Tak,王小德,Ada,,1964-01-03,ECO,academic,2019-08-26,2024-10-15,,siu.wong51@hvu.example
+S00246,Jensen,Julia C,,,,1993-01-10,LAN,academic,2019-07-10,,,julia.jensen52@hvu.example
+S00247,Harris,Sarah R,,,,1970-12-19,CSC,academic,2022-12-25,,,sarah.harris53@hvu.example
+S00248,Yang,Pengdan,杨鹏丹,,,1968-05-31,ENG,academic,2020-09-10,,,pengdan.yang54@hvu.example
+S00249,Huang,Xiugui,黄秀桂,,,1968-05-07,BIO,academic,2021-02-07,,0000-0000-6050-8237,xiugui.huang55@hvu.example
+S00250,Yeung,Kin Keung,杨健强,Peter,,1986-09-29,LAN,academic,2009-04-29,,,kin.yeung56@hvu.example
+S00251,Cho,Joonho,,,,1980-01-01,MTH,academic,2013-06-10,2017-10-07,,joonho.cho57@hvu.example
+S00252,Zhou,Yangfei,周洋飞,,,1973-06-06,MED,academic,2006-09-27,,,yangfei.zhou58@hvu.example
+S00253,Tsui,Hsiu-ch'ao,崔秀超,,,1979-09-14,ENG,professional,2011-10-24,,,hsiu.tsui59@hvu.example
+S00254,Xiong,Pingying,熊平英,,,1970-04-10,LAN,academic,2010-08-22,,,pingying.xiong60@hvu.example
+S00255,Quinn,Alexander,,,,1964-10-07,LAN,academic,2022-06-28,,0000-0000-6123-5568,alexander.quinn61@hvu.example
+S00256,Anderson,Mark C,,,,1993-04-16,PHY,academic,2023-03-15,,0000-0000-0946-5876,mark.anderson62@hvu.example
+S00257,Li,Ying,李英,,,1984-01-07,MTH,academic,2026-01-07,,,ying.li63@hvu.example
+S00258,Łukasik,Daniel,,,,1972-05-10,LAN,academic,2012-11-20,,0000-0000-3664-1097,daniel.ukasik64@hvu.example
+S00259,Hui,Sau Keung,许秀强,Sharon,,1989-02-10,EDU,academic,2026-01-23,,,sau.hui65@hvu.example
+S00260,Mai,Pengyan,麦鹏燕,,,1971-02-18,EDU,academic,2006-07-22,,,pengyan.mai66@hvu.example
+S00261,Chen,Taojun,陈涛军,,,1996-01-03,CSC,academic,2018-10-26,,0000-0000-0856-5488,taojun.chen67@hvu.example
+S00262,Thompson,Christopher E,,,,1989-05-01,LAN,academic,2014-04-10,2025-06-09,,christopher.thompson68@hvu.example
+S00263,Hall,Rachel,,,,1972-01-30,CHM,professional,2025-03-22,,,rachel.hall69@hvu.example
+S00264,Ma,Xiazhi,马霞志,,,1962-02-06,BIO,academic,2013-12-11,,,xiazhi.ma70@hvu.example
+S00265,Turner,Peter J,,,,1966-04-28,ECO,academic,2012-09-22,,,peter.turner71@hvu.example
+S00266,Zeng,Hao,曾浩,,,1964-07-05,EDU,academic,2013-06-23,,,hao.zeng72@hvu.example
+S00267,Duong,Huu Khoa,Dương Hữu Khoa,,,1990-10-15,CHM,professional,2019-12-14,,,khoa.duong73@hvu.example
+S00268,Clarke,Mark,,,,1965-06-17,LAN,academic,2007-05-17,,,mark.clarke74@hvu.example
+S00269,Chou,Yen-kuo,周燕国,,,1995-04-29,MTH,professional,2007-04-17,,,yen.chou75@hvu.example
+S00270,Osborne,Rachel J,,,,1968-09-09,ADM,professional,2014-12-25,,,rachel.osborne76@hvu.example
+S00271,Novak,Michael,,,,1985-01-18,CHM,academic,2021-07-12,,0000-0000-1918-1885,michael.novak77@hvu.example
+S00272,Robinson,Jennifer,,,,1972-07-12,CSC,academic,2010-10-31,2021-03-01,0000-0000-5586-7948,jennifer.robinson78@hvu.example
+S00273,Petrov,Jennifer L,,,,1973-06-03,MED,academic,2006-11-26,,0000-0000-1186-2715,jennifer.petrov79@hvu.example
+S00274,Li,Pinghai,李平海,,,1994-09-07,LAN,academic,2012-10-07,,0000-0000-8927-2360,pinghai.li80@hvu.example
+S00275,Li,Binxin,李斌欣,,,1987-09-18,ADM,professional,2009-10-21,,,binxin.li81@hvu.example
+S00276,Chen,Guiyu,陈桂雨,,,1968-09-23,LAN,academic,2017-01-14,2019-08-14,0000-0000-0184-6017,guiyu.chen82@hvu.example
+S00277,Kaur,William B,,,,1965-09-16,MTH,academic,2022-01-18,,0000-0000-8065-9462,william.kaur83@hvu.example
+S00278,Bui,Thi Anh,Bùi Thị Anh,,,1971-11-26,ECO,academic,2017-02-13,,,anh.bui84@hvu.example
+S00279,Fischer,Michael J,,,,1973-04-14,CHM,academic,2023-10-31,,,michael.fischer85@hvu.example
+S00280,Smith,Robert,,,,1973-06-04,MTH,academic,2005-10-22,,,robert.smith86@hvu.example
+S00281,Mok,Tin Lai,莫天丽,,,1962-12-29,LAN,academic,2024-04-23,,0000-0000-2363-0479,tin.mok87@hvu.example
+S00282,Xia,Penglong,夏鹏龙,,,1988-05-29,BIO,professional,2018-05-06,2024-05-09,,penglong.xia88@hvu.example
+S00283,Ho,Ka Chak,何嘉泽,Vincent,,1962-09-05,LAN,academic,2016-11-18,,0000-0000-4343-7983,ka.ho89@hvu.example
+S00284,Kim,Bo-ra,,,,1967-11-28,EDU,academic,2014-09-10,,0000-0000-8886-5156,bo.kim90@hvu.example
+S00285,Tang,Chieh-yang,唐杰洋,Cindy,,1962-03-12,ENG,academic,2020-06-18,,,chieh.tang91@hvu.example
+S00286,Tran,Huu Huong,Trần Hữu Hương,,,1975-06-19,MTH,academic,2025-11-06,,0000-0000-9971-7773,huong.tran92@hvu.example
+S00287,Wong,Long Ling,黄朗玲,,,1959-11-22,ECO,academic,2021-01-03,,,long.wong93@hvu.example
+S00288,Hon,Yee Chak,韩宜泽,,,1971-09-09,EDU,academic,2020-01-16,,0000-0000-2326-9273,yee.hon94@hvu.example
+S00289,Zhang,Ningxiao,张宁晓,,,1982-09-23,MTH,academic,2008-03-01,2014-04-15,0000-0000-1488-1719,ningxiao.zhang95@hvu.example
+S00290,Oh,Jae-won,,,,1991-03-20,ECO,academic,2012-04-30,,0000-0000-2920-098X,jae.oh96@hvu.example
+S00291,Hoang,Van Phuong,Hoàng Văn Phương,,,1958-11-04,MED,academic,2014-03-23,2018-12-31,,phuong.hoang0@hvu.example
+S00292,Cheung,Kwok Sze,张国诗,,,1971-03-06,PHY,academic,2009-07-01,,,kwok.cheung1@hvu.example
+S00293,Lui,Ching Long,雷静朗,Karen,,1969-11-02,CSC,professional,2025-08-21,,,ching.lui2@hvu.example
+S00294,Edwards,Katherine J,,,,1968-04-06,CHM,academic,2021-12-22,,0000-0000-0746-583X,katherine.edwards3@hvu.example
+S00295,Zhou,Dan,周丹,,,1967-11-13,ENG,academic,2008-10-02,,,dan.zhou4@hvu.example
+S00296,Wu,I-yu,吴怡玉,,,1964-06-07,MED,academic,2025-07-20,,,i.wu5@hvu.example
+S00297,Luo,Mingna,罗明娜,,,1983-06-13,ADM,professional,2018-03-25,,,mingna.luo6@hvu.example
+S00298,Le,Van Hai,Lê Văn Hải,,,1987-01-15,MTH,academic,2024-05-30,,0000-0000-3929-6524,hai.le7@hvu.example
+S00299,Wang,Weilei,王伟磊,,,1962-07-10,BIO,professional,2026-04-25,2026-11-11,,weilei.wang8@hvu.example
+S00300,Ingram,Patrick R,,,,1985-01-25,MTH,academic,2011-01-10,,,patrick.ingram9@hvu.example
+S00301,Anderson,Anna,,,,1965-03-11,ENG,academic,2015-03-31,2026-05-02,,anna.anderson10@hvu.example
+S00302,Turner,Marco,,,,1970-09-07,ENG,professional,2005-03-21,,,marco.turner11@hvu.example
+S00303,Hon,Chun Nga,韩振雅,,,1979-11-28,MED,academic,2019-02-24,,,chun.hon12@hvu.example
+S00304,Wong,Sau Sze,王秀诗,Sharon,,1964-03-29,ECO,academic,2015-06-19,,,sau.wong13@hvu.example
+S00305,Lin,Long,林龙,Kevin,,1978-12-31,ADM,professional,2007-05-30,,,long.lin14@hvu.example
+S00306,Osborne,Tobias,,,,1983-11-28,BIO,professional,2007-05-09,,,tobias.osborne15@hvu.example
+S00307,Rahman,Andrew,,,,1985-06-29,CSC,academic,2007-03-10,,0000-0000-0051-1872,andrew.rahman16@hvu.example
+S00308,Wang,Zhiyu,王志宇,,,1978-04-08,CHM,academic,2006-03-31,,,zhiyu.wang17@hvu.example
+S00309,Yiu,Ting Wing,姚婷颖,Amy,,1984-07-07,BIO,academic,2016-12-02,,,ting.yiu18@hvu.example
+S00310,Murphy,Peter A,,,,1983-10-13,MED,academic,2007-05-06,,,peter.murphy19@hvu.example
+S00311,Osborne,Anna R,,,,1993-03-22,ENG,academic,2022-04-22,,,anna.osborne20@hvu.example
+S00312,Le,Quoc Phuong,Lê Quốc Phương,,,1992-05-23,CSC,professional,2025-11-23,2026-07-13,,phuong.le21@hvu.example
+S00313,Nguyen,Van Bao,Nguyễn Văn Bảo,,,1989-12-21,BIO,academic,2005-01-12,,0000-0000-6226-4096,bao.nguyen22@hvu.example
+S00314,Zhu,Feichen,朱飞晨,,,1967-03-25,MED,academic,2020-08-22,,,feichen.zhu23@hvu.example
+S00315,Osborne,Margaret J,,,,1976-12-18,CSC,academic,2015-06-23,,0000-0000-5281-4509,margaret.osborne24@hvu.example
+S00316,Wong,Man Lai,王敏丽,,,1983-04-11,ECO,academic,2019-11-20,,0000-0000-2041-915X,man.wong25@hvu.example
+S00317,Oh,Seo-yeon,,,,1958-09-02,LAN,academic,2014-07-18,,0000-0000-8451-7218,seo.oh26@hvu.example
+S00318,Nguyen,Van Huy,Nguyễn Văn Huy,,,1995-01-14,MED,academic,2013-03-05,,,huy.nguyen27@hvu.example
+S00319,Mok,Sau Ching,莫秀晴,,,1983-11-24,EDU,professional,2011-05-05,,,sau.mok28@hvu.example
+S00320,Kim,Bo-ra,,,,1966-03-04,EDU,academic,2013-05-30,,0000-0000-1876-2573,bo.kim29@hvu.example
+S00321,Park,Bora,,,,1973-02-16,PHY,academic,2007-10-26,,0000-0000-3328-6982,bora.park30@hvu.example
+S00322,Zhou,Yongyu,周勇雨,,,1977-02-12,EDU,professional,2012-06-27,,,yongyu.zhou31@hvu.example
+S00323,Silva,Isabel L,,,,1976-04-18,BIO,academic,2016-02-17,2017-03-28,,isabel.silva32@hvu.example
+S00324,Pan,Hsiao-p'eng,潘晓鹏,Cindy,,1996-06-01,ENG,academic,2013-04-14,,,hsiao.pan33@hvu.example
+S00325,Li,Zhiqiang,黎志强,Amy,,1979-11-10,MTH,academic,2009-03-31,,,zhiqiang.li34@hvu.example
+S00326,Xu,Jie,许杰,,,1969-05-23,PHY,academic,2023-03-27,,0000-0000-4404-1171,jie.xu35@hvu.example
+S00327,Cho,Chan-wook,,,,1965-02-04,LAN,academic,2008-11-05,,0000-0000-9151-586X,chan.cho36@hvu.example
+S00328,To,Hiu Chi,杜晓志,,,1973-11-28,MED,academic,2023-11-11,,,hiu.to37@hvu.example
+S00329,Quinn,Claire B,,,,1964-11-23,PHY,academic,2007-08-18,,,claire.quinn38@hvu.example
+S00330,MacDonald,Laura R,,,,1992-04-10,ADM,professional,2018-06-26,,,laura.macdonald39@hvu.example
+S00331,Doyle,Matthew,,,,1961-04-13,PHY,academic,2005-05-26,2021-05-22,,matthew.doyle40@hvu.example
+S00332,Murphy,Tobias A,,,,1978-04-20,MTH,academic,2017-05-25,,0000-0000-2097-4735,tobias.murphy41@hvu.example
+S00333,Wright,Oliver M,,,,1980-04-05,BIO,academic,2020-01-22,,0000-0000-9326-4152,oliver.wright42@hvu.example
+S00334,Lee,Yu-chih,李玉志,,,1958-10-15,ENG,academic,2024-01-07,,0000-0000-2967-2311,yu.lee43@hvu.example
+S00335,Lee,Na-yu,李娜雨,,,1990-11-15,MTH,academic,2010-01-03,,,na.lee44@hvu.example
+S00336,Nguyen,Quoc Khoa,Nguyễn Quốc Khoa,,,1995-09-21,ECO,academic,2010-08-28,,0000-0000-7159-7415,khoa.nguyen45@hvu.example
+S00337,Dai,Jiejian,戴杰建,,,1976-06-28,LAN,academic,2007-01-06,2018-04-02,0000-0000-2885-9002,jiejian.dai46@hvu.example
+S00338,Moreau,Daniel A,,,,1984-07-20,LAN,academic,2025-12-17,,0000-0000-5616-0098,daniel.moreau47@hvu.example
+S00339,Lee,Tzu-yu,李子玉,,,1966-06-08,ADM,professional,2011-01-01,,,tzu.lee48@hvu.example
+S00340,Kwok,Wing Kam,郭永锦,Ada,,1992-11-18,ECO,professional,2022-11-28,,,wing.kwok49@hvu.example
+S00341,Li,Xiajing,黎霞静,,,1970-07-28,MTH,academic,2010-01-23,,0000-0000-0595-4648,xiajing.li50@hvu.example
+S00342,Tran,Thi Hai,Trần Thị Hải,,,1980-06-18,MED,academic,2026-05-15,,,hai.tran51@hvu.example
+S00343,Liu,Gang,刘刚,,,1971-12-31,CHM,academic,2007-06-07,,0000-0000-1710-8019,gang.liu52@hvu.example
+S00344,White,Matthew,,,,1990-12-07,MED,professional,2006-11-01,,,matthew.white53@hvu.example
+S00345,Tai,Chih-hai,戴志海,Jason,,1968-12-01,ECO,academic,2019-08-17,,,chih.tai54@hvu.example
+S00346,Walker,Tobias,,,,1973-06-27,ENG,academic,2023-07-05,,,tobias.walker55@hvu.example
+S00347,Hughes,Simon E,,,,1965-01-01,ENG,academic,2009-01-04,,0000-0000-8298-746X,simon.hughes56@hvu.example
+S00348,Suen,Sze Ching,孙诗晴,,,1972-06-27,ENG,academic,2017-09-20,,,sze.suen57@hvu.example
+S00349,Novak,Amelia,,,,1986-12-31,ADM,professional,2022-10-16,,,amelia.novak58@hvu.example
+S00350,Nguyen,Thi Vy,Nguyễn Thị Vy,,,1995-06-05,CSC,academic,2025-02-05,2026-10-11,,vy.nguyen59@hvu.example
+S00351,Nguyen,Van Vy,Nguyễn Văn Vy,,,1991-07-03,EDU,professional,2019-04-25,,,vy.nguyen60@hvu.example
+S00352,White,Sophie E,,,,1985-10-14,CHM,professional,2018-08-12,,,sophie.white61@hvu.example
+S00353,Zhao,Yuwei,赵玉伟,,,1992-08-30,MTH,academic,2014-10-01,2021-12-17,0000-0000-5607-8975,yuwei.zhao62@hvu.example
+S00354,Cheng,Fangyong,程芳勇,,,1963-05-24,LAN,academic,2022-05-13,,0000-0000-5981-8991,fangyong.cheng63@hvu.example
+S00355,Tso,Ting Mei,曹婷美,Kevin,,1974-02-27,PHY,professional,2013-10-10,,,ting.tso64@hvu.example
+S00356,Lu,Kang-hua,陆刚华,,,1994-07-12,BIO,academic,2021-05-09,,,kang.lu65@hvu.example
+S00357,Hong,Yu,洪宇,,,1979-06-09,MED,academic,2015-09-19,,0000-0000-6584-4352,yu.hong66@hvu.example
+S00358,Chen,Binbin,陈斌斌,Ivan,,1980-07-20,CHM,academic,2015-02-16,,,binbin.chen67@hvu.example
+S00359,Kwok,Man Cheuk,郭敏卓,Raymond,,1974-07-28,CSC,academic,2009-06-15,,0000-0000-3973-5515,man.kwok68@hvu.example
+S00360,Yeung,Chi Tin,杨志天,,,1986-01-12,ADM,professional,2019-04-17,,,chi.yeung69@hvu.example
+S00361,Chiu,Man Siu,赵敏小,Peter,,1981-08-11,ADM,professional,2005-09-30,,,man.chiu70@hvu.example
+S00362,Doyle,Oliver,,,,1969-01-30,CSC,professional,2023-07-10,2024-12-07,,oliver.doyle71@hvu.example
+S00363,Leung,Long Chun,梁朗俊,,,1985-04-29,CHM,academic,2025-04-18,,,long.leung72@hvu.example
+S00364,Nolan,Mark J,,,,1993-04-19,CHM,professional,2019-09-02,,,mark.nolan73@hvu.example
+S00365,Teng,Chih-chien,邓志建,,,1994-01-29,MED,academic,2020-08-22,,,chih.teng74@hvu.example
+S00366,Wei,Haojia,魏浩嘉,,,1994-10-16,ENG,academic,2008-01-14,,0000-0000-9295-504X,haojia.wei75@hvu.example
+S00367,Dai,Jingjie,戴静杰,,,1974-11-02,BIO,professional,2020-02-18,,,jingjie.dai76@hvu.example
+S00368,Chan,Ming Lai,陈明丽,,,1985-02-16,BIO,academic,2011-12-16,,0000-0000-0127-0433,ming.chan77@hvu.example
+S00369,Wan,Tak Kwong,温德光,,,1962-02-23,LAN,academic,2025-02-17,,,tak.wan78@hvu.example
+S00370,Huang,Zhibin,黄志斌,,,1988-04-06,MED,academic,2011-04-17,,0000-0000-4849-1727,zhibin.huang79@hvu.example
+S00371,Doyle,Alexander,,,,1964-04-07,PHY,academic,2020-01-01,,,alexander.doyle80@hvu.example
+S00372,Kaur,Rachel,,,,1985-01-07,CHM,academic,2020-04-26,,,rachel.kaur81@hvu.example
+S00373,Hui,Chi Ling,许志玲,Karen,,1976-01-19,ECO,academic,2011-09-03,,,chi.hui82@hvu.example
+S00374,Ferrari,Helen,,,,1975-03-07,CSC,academic,2023-09-10,,0000-0000-7311-2864,helen.ferrari83@hvu.example
+S00375,Guo,Zi,郭子,,,1973-10-06,MTH,professional,2018-05-18,,,zi.guo84@hvu.example
+S00376,Chen,Zhilan,陈志兰,,,1959-09-27,MED,academic,2005-12-08,,,zhilan.chen85@hvu.example
+S00377,Schmidt,David E,,,,1979-10-10,ENG,academic,2006-05-27,,,david.schmidt86@hvu.example
+S00378,Wong,Po Ching,黄宝晴,Kelvin,,1977-07-13,PHY,academic,2008-05-29,,0000-0000-1019-1112,po.wong87@hvu.example
+S00379,Zhong,Junxiu,钟军秀,Cindy,,1965-08-07,PHY,academic,2020-05-28,,0000-0000-2376-9315,junxiu.zhong88@hvu.example
+S00380,Huang,Zi,黄梓,,,1959-07-26,CSC,academic,2022-03-21,,,zi.huang89@hvu.example
+S00381,Ho,Cheuk Ka,何卓家,,,1965-02-11,EDU,professional,2020-04-28,,,cheuk.ho90@hvu.example
+S00382,Yeung,Tin Siu,杨天小,,,1976-11-02,PHY,academic,2024-07-08,2025-03-10,0000-0000-4698-1327,tin.yeung91@hvu.example
+S00383,He,Fang,何芳,Raymond,,1987-02-19,CSC,professional,2012-10-13,,,fang.he92@hvu.example
+S00384,Han,Hsia-ying,韩霞颖,Ivan,,1992-04-21,ENG,academic,2006-12-08,2011-10-10,0000-0000-2263-4275,hsia.han93@hvu.example
+S00385,Tsang,Lai Ching,曾丽晴,Karen,,1995-06-16,ENG,academic,2008-08-12,,,lai.tsang94@hvu.example
+S00386,Sung,Chun-han,宋军涵,Irene,,1985-10-25,CHM,academic,2025-11-28,,,chun.sung95@hvu.example
+S00387,Green,Alexander D,,,,1965-06-22,EDU,academic,2014-12-03,,0000-0000-5837-8752,alexander.green96@hvu.example
+S00388,Hsu,Ch'iang-k'ai,徐强凯,,,1970-03-11,BIO,academic,2008-05-12,,0000-0000-5571-3199,chiang.hsu0@hvu.example
+S00389,Lin,Chih-kuo,林志国,Cindy,,1960-12-01,MED,academic,2021-11-23,,,chih.lin1@hvu.example
+S00390,Huang,Xiaoyong,黄晓勇,,,1991-02-03,MTH,professional,2006-09-07,,,xiaoyong.huang2@hvu.example
+S00391,Chen,Wen,陈文,,,1978-03-05,MED,professional,2017-10-01,,,wen.chen3@hvu.example
+S00392,So,Man Nga,苏文雅,Joyce,,1989-08-03,EDU,professional,2013-06-06,,,man.so4@hvu.example
+S00393,He,Jie,何杰,Vivian,,1959-07-30,MTH,academic,2006-10-15,,,jie.he5@hvu.example
+S00394,Kwan,Chun Hiu,关振晓,,,1968-03-15,ECO,academic,2017-06-11,,0000-0000-6378-1458,chun.kwan6@hvu.example
+S00395,Kang,Minjun,,,,1964-12-04,ENG,academic,2008-08-06,,,minjun.kang7@hvu.example
+S00396,Wong,Ka Hiu,黄嘉晓,,,1961-01-27,CSC,academic,2011-08-29,,0000-0000-6378-8529,ka.wong8@hvu.example
+S00397,Cho,Bora,,,,1985-02-17,LAN,academic,2020-07-17,,,bora.cho9@hvu.example
+S00398,Cheung,Ka Keung,张家强,,,1991-02-12,EDU,academic,2014-04-15,2025-09-05,0000-0000-9052-4158,ka.cheung10@hvu.example
+S00399,Li,Haojia,李浩嘉,,,1991-01-13,BIO,professional,2021-02-06,,,haojia.li11@hvu.example
+S00400,Tang,Tsz Kwok,邓子国,Kevin,,1984-07-08,EDU,academic,2010-01-25,,0000-0000-9801-251X,tsz.tang12@hvu.example
+S00401,Tse,Sze Ting,谢诗婷,Raymond,,1979-03-03,PHY,academic,2016-01-25,2026-04-18,,sze.tse13@hvu.example
+S00402,Gallagher,Elena,,,,1974-05-28,ADM,professional,2020-06-18,,,elena.gallagher14@hvu.example
+S00403,Kaur,William B,,,,1993-08-13,BIO,academic,2022-05-31,,,william.kaur15@hvu.example
+S00404,Wong,Ka Wing,王嘉永,,,1958-03-15,CSC,academic,2009-11-23,,0000-0000-4634-0853,ka.wong16@hvu.example
+S00405,Young,Michael B,,,,1968-01-13,BIO,academic,2021-09-22,,0000-0000-3409-3568,michael.young17@hvu.example
+S00406,Jensen,Elizabeth,,,,1958-08-04,EDU,academic,2016-02-09,,0000-0000-9113-0994,elizabeth.jensen18@hvu.example
+S00407,Li,Qiangqi,李强琪,,,1962-06-20,PHY,academic,2016-08-26,,,qiangqi.li19@hvu.example
+S00408,Sutherland,Matthew D,,,,1962-02-07,MTH,professional,2008-02-15,,,matthew.sutherland20@hvu.example
+S00409,Han,Su-bin,,,,1987-08-05,PHY,professional,2015-07-25,,,su.han21@hvu.example
+S00410,Łukasik,Christopher B,,,,1966-04-18,CSC,academic,2005-10-21,,0000-0000-5900-6619,christopher.ukasik22@hvu.example
+S00411,Schmidt,Ingrid J,,,,1985-01-23,CHM,professional,2022-03-19,,,ingrid.schmidt23@hvu.example
+S00412,Ho,Chun Sze,何俊诗,,,1977-07-30,ADM,professional,2023-07-31,2025-07-26,,chun.ho24@hvu.example
+S00413,Sun,Najing,孙娜静,,,1963-12-06,ENG,academic,2008-03-15,,0000-0000-2793-2271,najing.sun25@hvu.example
+S00414,Oh,Hyun-woo,,,,1988-11-07,PHY,academic,2021-05-25,,,hyun.oh26@hvu.example
+S00415,He,Xinzi,何欣子,,,1963-01-18,MTH,professional,2016-11-05,,,xinzi.he27@hvu.example
+S00416,Zheng,Yunxiu,郑云秀,,,1983-10-17,CSC,academic,2010-01-26,,,yunxiu.zheng28@hvu.example
+S00417,Tin,Man Tin,田文天,,,1965-11-27,EDU,academic,2008-01-06,,0000-0000-5373-3065,man.tin29@hvu.example
+S00418,Mai,Lan-yun,麦兰云,Kelvin,,1982-10-05,LAN,academic,2018-02-21,,,lan.mai30@hvu.example
+S00419,Kwok,Mei Man,郭美文,,,1996-01-25,CSC,academic,2022-10-02,,,mei.kwok31@hvu.example
+S00420,Lui,Chun Ching,雷俊静,Tony,,1980-10-26,BIO,academic,2019-05-16,,0000-0000-6832-7393,chun.lui32@hvu.example
+S00421,Chiu,Nga Ho,赵雅浩,Vivian,,1984-06-01,ENG,academic,2019-08-25,,0000-0000-3690-263X,nga.chiu33@hvu.example
+S00422,Green,Lucas,,,,1993-08-15,CSC,professional,2024-07-04,,,lucas.green34@hvu.example
+S00423,Shen,Ningchen,沈宁晨,,,1959-02-21,LAN,academic,2012-08-08,,,ningchen.shen35@hvu.example
+S00424,Costa,Michael,,,,1989-05-26,PHY,academic,2020-02-29,,,michael.costa36@hvu.example
+S00425,Carter,Robert D,,,,1961-12-31,MED,academic,2019-12-24,,,robert.carter37@hvu.example
+S00426,MacDonald,Ingrid B,,,,1960-11-17,CSC,academic,2018-05-20,,0000-0000-2379-9776,ingrid.macdonald38@hvu.example
+S00427,Harris,Oliver,,,,1985-10-17,EDU,academic,2005-10-12,,,oliver.harris39@hvu.example
+S00428,Doyle,Lucas,,,,1959-09-16,EDU,professional,2007-02-08,,,lucas.doyle40@hvu.example
+S00429,Liu,Zijun,刘子军,,,1967-06-28,ECO,professional,2008-02-03,2014-04-16,,zijun.liu41@hvu.example
+S00430,Lee,Lai Ho,李丽浩,,,1964-07-16,ECO,academic,2024-10-07,2025-11-30,,lai.lee42@hvu.example
+S00431,Wong,Ka Man,黄家文,Ada,,1963-08-17,MTH,academic,2013-12-21,,0000-0000-9352-5236,ka.wong43@hvu.example
+S00432,Wang,Xiulong,王秀龙,,,1974-08-04,ADM,professional,2017-10-10,,,xiulong.wang44@hvu.example
+S00433,Wong,Chi Siu,王志小,Irene,,1985-07-26,CSC,professional,2013-08-26,,,chi.wong45@hvu.example
+S00434,Lee,Tzu-hsia,李子霞,,,1978-03-05,PHY,academic,2021-02-19,,0000-0000-2268-3587,tzu.lee46@hvu.example
+S00435,Bennett,Anna,,,,1960-01-27,LAN,academic,2013-05-14,,,anna.bennett47@hvu.example
+S00436,Song,Tingmin,宋婷敏,,,1984-01-14,MED,professional,2022-07-19,,,tingmin.song48@hvu.example
+S00437,Yao,Xiaosi,姚晓思,,,1961-08-25,ECO,academic,2008-10-02,,,xiaosi.yao49@hvu.example
+S00438,Hughes,Christopher R,,,,1976-09-20,BIO,professional,2014-07-13,,,christopher.hughes50@hvu.example
+S00439,Liu,Dan,刘丹,,,1990-05-02,MTH,academic,2013-05-15,,,dan.liu51@hvu.example
+S00440,Silva,Michael S,,,,1981-10-18,MED,academic,2023-12-29,2025-02-26,,michael.silva52@hvu.example
+S00441,Kowalski,Henrik,,,,1974-02-05,ENG,academic,2012-09-18,,,henrik.kowalski53@hvu.example
+S00442,Fan,Ka Chak,范嘉泽,,,1959-02-14,BIO,academic,2010-05-17,,,ka.fan54@hvu.example
+S00443,Zhang,Jiazhi,张佳志,,,1987-05-03,ADM,professional,2020-06-30,,,jiazhi.zhang55@hvu.example
+S00444,Osborne,James,,,,1959-10-27,CHM,professional,2022-10-02,2024-07-31,,james.osborne56@hvu.example
+S00445,Fletcher,Elena B,,,,1962-11-23,BIO,academic,2020-12-09,,,elena.fletcher57@hvu.example
+S00446,Young,Michael C,,,,1962-11-25,MED,academic,2007-03-27,2008-02-26,,michael.young58@hvu.example
+S00447,Suen,Kwong Kam,孙光锦,Amy,,1973-10-25,CSC,academic,2009-03-29,,0000-0000-8343-1500,kwong.suen59@hvu.example
+S00448,Cao,Yingming,曹英明,,,1969-07-04,EDU,academic,2011-06-20,,,yingming.cao60@hvu.example
+S00449,Wang,Fang-p'ing,王芳平,,,1993-01-27,BIO,professional,2018-02-04,,,fang.wang61@hvu.example
+S00450,Rahman,Katherine J,,,,1972-01-31,EDU,professional,2007-12-25,,,katherine.rahman62@hvu.example
+S00451,Cheung,Long Ting,张朗婷,,,1994-08-18,ECO,academic,2017-03-27,,0000-0000-3821-4902,long.cheung63@hvu.example
+S00452,Lau,Kin Ho,刘健浩,Eric,,1958-10-24,BIO,academic,2017-04-04,2024-01-15,,kin.lau64@hvu.example
+S00453,Wang,Taoqi,王涛琪,,,1978-12-28,CSC,professional,2014-11-25,,,taoqi.wang65@hvu.example
+S00454,Zhu,Chao,朱超,,,1971-03-14,MED,professional,2020-01-02,,,chao.zhu66@hvu.example
+S00455,Chen,Pinygu,陈平雨,,,1986-08-13,CHM,academic,2011-08-06,,,pingyu.chen67@hvu.example
+S00456,Kang,Seo-yeon,,,,1986-07-15,LAN,academic,2018-12-29,,0000-0000-0595-1244,seo.kang68@hvu.example
+S00457,Bui,Thi Hung,Bùi Thị Hùng,,,1973-07-15,ENG,academic,2021-02-04,,,hung.bui69@hvu.example
+S00458,Chiu,Kwong Chak,赵光泽,Vivian,,1991-09-07,ECO,academic,2019-01-30,,0000-0000-0279-0297,kwong.chiu70@hvu.example
+S00459,Wright,Michael J,,,,1989-02-26,MTH,professional,2014-03-07,,,michael.wright71@hvu.example
+S00460,Mercer,Katherine,,,,1976-11-02,ECO,academic,2012-12-17,,0000-0000-9297-3467,katherine.mercer72@hvu.example
+S00461,Brown,Elena L,,,,1993-03-29,ENG,academic,2013-07-22,,0000-0000-7555-9950,elena.brown73@hvu.example
+S00462,Jung,Bo-ra,,,,1984-09-07,BIO,professional,2022-06-04,,,bo.jung74@hvu.example
+S00463,Zhang,Yankai,张艳凯,,,1995-01-26,BIO,academic,2008-06-16,,,yankai.zhang75@hvu.example
+S00464,Kwan,Wai Chi,关伟志,,,1974-06-07,MED,academic,2008-08-13,,0000-0000-7597-0360,wai.kwan76@hvu.example
+S00465,Lee,Yen-lung,李艳龙,,,1971-09-27,ENG,academic,2009-01-04,,,yen.lee77@hvu.example
+S00466,Xia,Pengning,夏鹏宁,,,1972-04-25,MTH,professional,2018-01-26,2022-12-02,,pengning.xia78@hvu.example
+S00467,Wright,Elizabeth B,,,,1984-07-31,MED,academic,2006-01-18,,,elizabeth.wright79@hvu.example
+S00468,Rahman,Stefan B,,,,1981-06-22,CSC,academic,2016-02-27,,0000-0000-8046-7049,stefan.rahman80@hvu.example
+S00469,Du,Hanzi,杜涵梓,,,1962-09-07,EDU,academic,2023-10-12,,,hanzi.du81@hvu.example
+S00470,Han,Min-jun,,,,1971-04-05,ADM,professional,2023-11-27,,,min.han82@hvu.example
+S00471,Xu,Xuanyu,徐轩宇,,,1991-12-03,LAN,academic,2009-07-01,,,xuanyu.xu83@hvu.example
+S00472,Pham,Huu Khoa,Phạm Hữu Khoa,,,1964-08-10,BIO,academic,2008-11-02,,0000-0000-9647-4112,khoa.pham84@hvu.example
+S00473,Horvath,Alexander M,,,,1971-09-03,ADM,professional,2010-09-29,,,alexander.horvath85@hvu.example
+S00474,Choi,Ting Sau,蔡婷秀,,,1994-10-21,MTH,academic,2021-01-09,,0000-0000-7698-7607,ting.choi86@hvu.example
+S00475,Wang,Weihui,王伟慧,,,1992-10-01,EDU,academic,2016-08-15,,,weihui.wang87@hvu.example
+S00476,Wang,Binjia,王斌嘉,,,1987-12-18,MED,academic,2013-03-21,2022-11-18,0000-0000-2855-0056,binjia.wang88@hvu.example
+S00477,Rossi,Sophie,,,,1970-08-09,PHY,academic,2007-05-16,2016-07-11,0000-0000-5809-2316,sophie.rossi89@hvu.example
+S00478,Hsiao,Chia-ching,萧佳静,,,1980-12-30,ADM,professional,2006-02-25,,,chia.hsiao90@hvu.example
+S00479,Hu,Ying,胡英,,,1995-11-25,ENG,academic,2015-07-04,,,ying.hu91@hvu.example
+S00480,Lai,Xiachao,赖霞超,,,1993-02-01,BIO,academic,2009-12-19,,0000-0000-4465-9414,xiachao.lai92@hvu.example
+S00481,Cho,Joonho,,,,1989-01-09,EDU,academic,2012-10-04,,0000-0000-8851-7039,joonho.cho93@hvu.example
+S00482,Zhuang,Junyu,庄军玉,,,1993-10-24,BIO,academic,2024-09-04,,,junyu.zhuang94@hvu.example
+S00483,Hui,Nga Wing,许雅永,Tony,,1980-04-04,ENG,academic,2023-01-26,,0000-0000-6575-9879,nga.hui95@hvu.example
+S00484,Clarke,Robert M,,,,1961-02-03,PHY,academic,2008-01-24,,0000-0000-6346-6837,robert.clarke96@hvu.example
+S00485,Shin,Kyung-soo,,,,1974-03-22,LAN,professional,2009-12-06,,,kyung.shin0@hvu.example
+S00486,Gallagher,Peter,,,,1995-10-17,CHM,academic,2021-11-19,,0000-0000-7636-9606,peter.gallagher1@hvu.example
+S00487,Lee,Po Ching,李宝晴,Ivan,,1992-11-02,EDU,professional,2015-09-25,,,po.lee2@hvu.example
+S00488,Ferrari,Ingrid E,,,,1979-07-27,EDU,academic,2014-08-10,,0000-0000-3437-8344,ingrid.ferrari3@hvu.example
+S00489,Oh,Hye-jin,,,,1978-12-13,ECO,professional,2014-08-25,,,hye.oh4@hvu.example
+S00490,Chiu,Tzu-k'ai,邱梓凯,,,1971-08-30,MTH,professional,2005-10-14,,,tzu.chiu5@hvu.example
+S00491,He,Lanbin,何兰斌,,,1976-07-05,EDU,academic,2006-10-01,,,lanbin.he6@hvu.example
+S00492,Xu,Kaizi,徐凯梓,,,1992-10-04,ENG,academic,2018-10-30,,0000-0000-7566-6895,kaizi.xu7@hvu.example
+S00493,Mercer,Richard,,,,1959-10-27,PHY,professional,2017-10-24,,,richard.mercer8@hvu.example
+S00494,Young,Isabel M,,,,1985-01-23,MTH,academic,2008-04-25,2021-01-10,,isabel.young9@hvu.example
+S00495,Ingram,Marco C,,,,1978-10-16,MED,academic,2013-04-16,,0000-0000-6005-6728,marco.ingram10@hvu.example
+S00496,Lin,Yu-yu,林宇宇,,,1993-12-31,ADM,professional,2025-06-13,,,yu.lin11@hvu.example
+S00497,Osborne,Lucy J,,,,1961-08-20,EDU,professional,2015-03-22,,,lucy.osborne12@hvu.example
+S00498,Hui,Tsz Lai,许子丽,,,1973-02-17,ECO,academic,2021-03-28,,,tsz.hui13@hvu.example
+S00499,Law,Chi Siu,罗志小,Kelvin,,1981-04-21,PHY,academic,2021-05-13,,0000-0000-8288-9827,chi.law14@hvu.example
+S00500,Lu,Jian,卢建,,,1958-05-18,ENG,academic,2005-03-21,,0000-0000-9411-7162,jian.lu15@hvu.example
+S00501,García,Alexander S,,,,1982-09-16,ENG,academic,2022-12-29,,,alexander.garcia16@hvu.example
+S00502,Yeung,Kin Keung,杨健强,Eric,,1963-01-04,MED,academic,2013-03-18,,0000-0000-2209-159X,kin.yeung17@hvu.example
+S00503,Le,Quoc Anh,Lê Quốc Anh,,,1992-09-16,BIO,academic,2021-07-08,2025-03-27,,anh.le18@hvu.example
+S00504,Laurent,Katherine C,,,,1993-01-24,CHM,academic,2019-08-17,2025-09-23,0000-0000-0021-021X,katherine.laurent19@hvu.example
+S00505,Chang,Min-chia,张敏嘉,,,1974-10-30,CHM,professional,2006-07-30,,,min.chang20@hvu.example
+S00506,Tran,Hoang Huy,Trần Hoàng Huy,,,1963-09-03,LAN,academic,2018-10-26,2022-01-20,0000-0000-7576-8891,huy.tran21@hvu.example
+S00507,Ingram,Oliver E,,,,1976-03-15,PHY,academic,2011-01-14,,0000-0000-8467-4336,oliver.ingram22@hvu.example
+S00508,Wong,Chun Hiu,黄俊晓,Grace,,1979-09-09,ENG,academic,2018-04-08,,,chun.wong23@hvu.example
+S00509,O'Brien,Henrik C,,,,1981-11-15,CHM,academic,2024-09-07,,,henrik.obrien24@hvu.example
+S00510,Hsu,Ying-'peng,许颖鹏,,,1989-10-31,MED,academic,2022-05-21,,,ying.hsu25@hvu.example
+S00511,Sutherland,William,,,,1990-12-09,PHY,academic,2023-08-23,,,william.sutherland26@hvu.example
+S00512,Chou,Kuei-t'ing,周桂婷,,,1978-06-04,BIO,academic,2015-11-03,,0000-0000-0102-4769,kuei.chou27@hvu.example
+S00513,Nguyen,Huu Thao,Nguyễn Hữu Thảo,,,1975-07-29,BIO,academic,2009-02-14,,,thao.nguyen28@hvu.example
+S00514,Liu,Gang,刘刚,Ada,,1969-01-19,ENG,academic,2014-04-30,2023-04-14,,gang.liu29@hvu.example
+S00515,Tang,Zihui,唐子慧,,,1958-01-10,BIO,academic,2019-01-21,,0000-0000-0736-8407,zihui.tang30@hvu.example
+S00516,Jensen,Andrew,,,,1976-06-05,PHY,academic,2020-11-08,,,andrew.jensen31@hvu.example
+S00517,Wu,Fang,吴芳,,,1977-07-13,ECO,academic,2014-01-16,,0000-0000-0023-983X,fang.wu32@hvu.example
+S00518,Wu,Tsz Lai,胡子丽,Vincent,,1995-06-28,MED,academic,2010-10-20,,0000-0000-8099-7605,tsz.wu33@hvu.example
+S00519,Tan,Xinlei,谭欣磊,Amy,,1973-10-01,CHM,professional,2022-03-07,,,xinlei.tan34@hvu.example
+S00520,Liu,K'ai-p'eng,刘凯鹏,,,1981-12-04,BIO,academic,2007-03-19,,,kai.liu35@hvu.example
+S00521,Wilson,Marco B,,,,1995-07-01,BIO,academic,2005-06-20,,0000-0000-6088-7978,marco.wilson36@hvu.example
+S00522,He,Minyu,何敏雨,,,1963-09-27,MED,academic,2010-01-28,,,minyu.he37@hvu.example
+S00523,Edwards,Lucas,,,,1993-05-21,CSC,professional,2010-11-16,,,lucas.edwards38@hvu.example
+S00524,Wang,Long,王龙,,,1970-10-31,LAN,academic,2025-08-20,,,long.wang39@hvu.example
+S00525,Kowalski,Elizabeth B,,,,1958-01-10,ADM,professional,2012-12-09,,,elizabeth.kowalski40@hvu.example
+S00526,Hall,Thomas,,,,1983-09-01,MED,academic,2019-05-03,,0000-0000-8235-0899,thomas.hall41@hvu.example
+S00527,Huynh,Thi Hai,Huỳnh Thị Hải,,,1969-10-02,CHM,academic,2015-07-01,,,hai.huynh42@hvu.example
+S00528,Clarke,Anna M,,,,1981-12-10,ENG,academic,2013-06-11,,,anna.clarke43@hvu.example
+S00529,Wu,Han-hui,吴涵慧,,,1984-06-30,CHM,professional,2015-10-14,,,han.wu44@hvu.example
+S00530,Zhang,Yunfei,张云飞,,,1979-08-19,PHY,professional,2011-02-06,,,yunfei.zhang45@hvu.example
+S00531,Walker,Robert A,,,,1966-11-11,MED,professional,2019-09-15,,,robert.walker46@hvu.example
+S00532,Janssen,Simon,,,,1977-12-27,ADM,professional,2023-12-09,,,simon.janssen47@hvu.example
+S00533,Xu,Xiuming,徐秀明,,,1970-11-20,PHY,academic,2016-02-23,2025-07-19,0000-0000-1427-1144,xiuming.xu48@hvu.example
+S00534,Li,Xiu,李秀,Winnie,,1982-02-27,MED,academic,2015-02-24,2019-08-18,0000-0000-6978-2531,xiu.li49@hvu.example
+S00535,Robinson,Rachel,,,,1996-05-25,ECO,professional,2016-10-03,2026-06-08,,rachel.robinson50@hvu.example
+S00536,Wang,Hsin-pin,王欣斌,Ivan,,1961-12-04,BIO,academic,2020-06-12,,0000-0000-9225-7663,hsin.wang51@hvu.example
+S00537,Wong,Ho Sau,王浩秀,,,1961-05-27,CSC,academic,2009-08-11,,,ho.wong52@hvu.example
+S00538,Law,Ting Sze,罗婷思,Amy,,1969-12-04,CHM,academic,2009-02-18,,,ting.law53@hvu.example
+S00539,Huang,Zhixia,黄志霞,,,1968-09-01,ENG,academic,2014-10-20,2017-08-27,0000-0000-8703-6356,zhixia.huang54@hvu.example
+S00540,Liang,Tzu-chun,梁梓军,,,1993-02-25,MED,professional,2007-01-17,,,tzu.liang55@hvu.example
+S00541,Keane,Grace C,,,,1966-11-10,MED,academic,2020-07-02,,,grace.keane56@hvu.example
+S00542,Fung,Po Nga,冯宝雅,,,1958-07-06,MED,academic,2017-04-19,,0000-0000-4844-0436,po.fung57@hvu.example
+S00543,Zhuang,Hao,庄浩,,,1991-12-01,EDU,academic,2016-06-22,,0000-0000-3809-9027,hao.zhuang58@hvu.example
+S00544,Turner,Julia,,,,1962-05-16,ENG,academic,2026-06-03,2026-12-20,0000-0000-8910-1561,julia.turner59@hvu.example
+S00545,Thompson,Jennifer,,,,1961-03-11,ENG,academic,2023-08-11,,0000-0000-7732-9868,jennifer.thompson60@hvu.example
+S00546,Cui,Gangjie,崔刚杰,,,1967-04-21,LAN,professional,2011-05-28,,,gangjie.cui61@hvu.example
+S00547,Siu,Kwong Tsz,萧光子,,,1965-02-04,ECO,professional,2016-11-09,,,kwong.siu62@hvu.example
+S00548,Huang,Lanting,黄兰婷,Eric,,1975-02-07,MED,professional,2011-11-17,2025-06-23,,lanting.huang63@hvu.example
+S00549,Liu,Pin-ying,刘斌颖,Eric,,1958-10-16,MTH,academic,2014-03-17,,,pin.liu64@hvu.example
+S00550,He,Xiaoyan,何晓燕,,,1972-04-07,ENG,academic,2019-05-04,,,xiaoyan.he65@hvu.example
+S00551,Walker,Nadia E,,,,1966-07-18,BIO,academic,2013-05-27,,,nadia.walker66@hvu.example
+S00552,Xu,Xiaoyong,徐晓勇,,,1968-06-19,ADM,professional,2015-04-22,,,xiaoyong.xu67@hvu.example
+S00553,Wright,Peter M,,,,1970-05-31,PHY,academic,2024-10-07,2026-08-30,0000-0000-9803-2836,peter.wright68@hvu.example
+S00554,MacDonald,James E,,,,1960-07-27,PHY,academic,2019-12-14,,0000-0000-7006-8853,james.macdonald69@hvu.example
+S00555,Li,Xuanyun,李轩云,Ada,,1981-01-29,MTH,academic,2006-04-06,,0000-0000-5161-3801,xuanyun.li70@hvu.example
+S00556,Oh,Seo-yeon,,,,1982-10-21,ENG,academic,2020-11-13,,,seo.oh71@hvu.example
+S00557,Xu,Xuanyan,徐轩艳,,,1994-09-30,LAN,academic,2022-06-26,,0000-0000-7112-1089,xuanyan.xu72@hvu.example
+S00558,Hoang,Van Tam,Hoàng Văn Tâm,,,1987-11-27,ENG,academic,2013-07-22,,0000-0000-9874-6185,tam.hoang73@hvu.example
+S00559,Wu,Chao,吴超,,,1974-01-01,ECO,academic,2010-12-30,,,chao.wu74@hvu.example
+S00560,Chou,Kang-p'eng,周刚鹏,,,1959-12-02,PHY,academic,2007-06-07,,,kang.chou75@hvu.example
+S00561,Wang,Qi,王琪,,,1958-08-15,ENG,academic,2006-04-06,2022-11-06,0000-0000-0562-506X,qi.wang76@hvu.example
+S00562,Hui,Siu Tat,许小达,,,1962-03-19,LAN,academic,2006-12-03,,,siu.hui77@hvu.example
+S00563,Chu,Ka Ho,朱家浩,,,1986-02-20,PHY,academic,2024-07-29,,0000-0000-0667-6600,ka.chu78@hvu.example
+S00564,Laurent,Daniel,,,,1967-08-05,LAN,academic,2010-01-02,,0000-0000-8835-9712,daniel.laurent79@hvu.example
+S00565,Kim,Na-young,,,,1994-11-16,CSC,academic,2012-12-05,2018-06-21,,na.kim80@hvu.example
+S00566,Whitfield,Emma,,,,1961-10-06,ECO,academic,2019-02-04,,0000-0000-3601-0682,emma.whitfield81@hvu.example
+S00567,Liu,Yanping,刘艳平,,,1986-01-14,LAN,academic,2019-05-28,,0000-0000-7428-8140,yanping.liu82@hvu.example
+S00568,Oh,Subin,,,,1967-06-24,EDU,academic,2024-11-02,,0000-0000-8003-6134,subin.oh83@hvu.example
+S00569,Lee,Yiu Kam,李耀锦,,,1990-03-04,ECO,professional,2011-08-26,,,yiu.lee84@hvu.example
+S00570,Song,Jian,宋建,,,1993-02-08,LAN,academic,2023-07-12,,,jian.song85@hvu.example
+S00571,Chu,Ching Yee,朱静宜,Vincent,,1996-09-05,CSC,professional,2012-03-16,,,ching.chu86@hvu.example
+S00572,Lau,Hiu Ho,刘晓浩,,,1967-09-08,MED,academic,2014-05-19,,,hiu.lau87@hvu.example
+S00573,Wright,Laura,,,,1984-02-15,LAN,academic,2023-06-23,,0000-0000-4269-1760,laura.wright88@hvu.example
+S00574,Chu,Tak Ching,朱德静,,,1972-11-20,ENG,academic,2023-07-27,,0000-0000-2537-6507,tak.chu89@hvu.example
+S00575,Zhou,Yupeng,周雨鹏,,,1986-12-22,ENG,academic,2014-04-21,2022-10-05,,yupeng.zhou90@hvu.example
+S00576,Pham,Huu Nam,Phạm Hữu Nam,,,1988-02-17,MED,academic,2023-12-26,,0000-0000-4714-7465,nam.pham91@hvu.example
+S00577,Law,Chak Nga,罗泽雅,,,1962-09-22,LAN,academic,2007-08-11,,,chak.law92@hvu.example
+S00578,Au,Ting Ho,区婷浩,,,1959-10-01,LAN,academic,2008-12-31,,,ting.au93@hvu.example
+S00579,Xie,Tingzhi,谢婷志,,,1980-02-23,BIO,academic,2005-11-07,,0000-0000-4122-1783,tingzhi.xie94@hvu.example
+S00580,Green,Iasbel E,,,,1988-03-12,CSC,academic,2010-02-22,,0000-0000-5407-943X,isabel.green95@hvu.example
+S00581,Zhang,Han,张涵,Vincent,,1990-05-27,PHY,academic,2017-09-16,,,han.zhang96@hvu.example
+S00582,Shek,Tak Sze,石德诗,,,1968-06-21,MTH,academic,2012-12-13,2020-10-04,0000-0000-7127-187X,tak.shek0@hvu.example
+S00583,Ma,Jiena,马杰娜,,,1971-04-01,LAN,academic,2013-11-08,,,jiena.ma1@hvu.example
+S00584,Wu,Yingchen,吴英晨,,,1988-11-29,EDU,professional,2006-12-12,,,yingchen.wu2@hvu.example
+S00585,Harris,Daniel R,,,,1972-06-12,ENG,academic,2018-09-01,,0000-0000-4973-0208,daniel.harris3@hvu.example
+S00586,Lee,Hsin-han,李欣涵,,,1981-04-25,BIO,academic,2018-10-06,,,hsin.lee4@hvu.example
+S00587,Ferrari,Helen B,,,,1967-06-12,ECO,academic,2018-01-02,,,helen.ferrari5@hvu.example
+S00588,Huynh,Thi Anh,Huỳnh Thị Anh,,,1966-07-09,MTH,professional,2006-11-10,,,anh.huynh6@hvu.example
+S00589,Petrov,Claire J,,,,1976-11-19,ECO,academic,2014-12-02,,,claire.petrov7@hvu.example
+S00590,Nolan,Patrick S,,,,1994-09-06,MTH,academic,2010-10-08,,0000-0000-4342-1439,patrick.nolan8@hvu.example
+S00591,Wu,Chenli,吴晨丽,,,1977-04-07,EDU,academic,2007-05-31,,0000-0000-1838-9879,chenli.wu9@hvu.example
+S00592,Lin,Junfei,林俊飞,,,1972-11-05,MED,professional,2019-02-24,,,junfei.lin10@hvu.example
+S00593,Lin,Xiaoying,林晓颖,,,1981-09-06,CSC,academic,2017-07-29,,,xiaoying.lin11@hvu.example
+S00594,Walker,Julia,,,,1968-01-31,LAN,professional,2018-09-29,,,julia.walker12@hvu.example
+S00595,Edwards,Fiona M,,,,1970-03-20,ECO,academic,2017-08-10,,0000-0000-7125-413X,fiona.edwards13@hvu.example
+S00596,Zhou,Yingxin,周颖欣,,,1984-02-25,ADM,professional,2024-08-14,,,yingxin.zhou14@hvu.example
+S00597,García,Victor S,,,,1978-02-11,MED,professional,2006-01-15,,,victor.garcia15@hvu.example
+S00598,Park,Sung-min,,,,1974-01-19,ENG,academic,2005-07-11,,0000-0000-6032-3339,sung.park16@hvu.example
+S00599,Wu,Jia,吴佳,,,1963-08-16,MTH,academic,2024-03-18,,,jia.wu17@hvu.example
+S00600,Tsui,Long Wing,徐朗颖,,,1981-07-27,ECO,academic,2009-10-19,,0000-0000-4649-6911,long.tsui18@hvu.example
+S00601,Hsiung,Ch'i-yu,熊琪宇,Kelvin,,1968-01-08,ENG,academic,2009-07-18,,,chi.hsiung19@hvu.example
+S00602,Park,Min-jun,,,,1996-09-27,EDU,professional,2016-04-03,,,min.park20@hvu.example
+S00603,Wang,Haiyu,王海玉,Amy,,1971-09-04,CSC,academic,2009-02-25,,,haiyu.wang21@hvu.example
+S00604,Sun,Lei,孙磊,,,1958-05-07,LAN,academic,2022-10-10,2026-09-07,0000-0000-0942-3051,lei.sun22@hvu.example
+S00605,Keane,Emma,,,,1976-05-15,ENG,academic,2018-06-22,,0000-0000-8336-5160,emma.keane23@hvu.example
+S00606,Zhu,Yanghai,朱洋海,Vivian,,1964-01-14,MTH,academic,2026-01-31,,0000-0000-6279-0475,yanghai.zhu24@hvu.example
+S00607,Thompson,Mark,,,,1980-01-12,ECO,academic,2009-11-05,,0000-0000-1624-131X,mark.thompson25@hvu.example
+S00608,Walker,Grace R,,,,1984-05-14,CSC,academic,2017-09-18,,0000-0000-8368-3468,grace.walker26@hvu.example
+S00609,Ingram,Ingrid,,,,1976-03-15,EDU,academic,2012-08-08,,0000-0000-4936-5669,ingrid.ingram27@hvu.example
+S00610,Martin,Nadia J,,,,1991-04-18,ADM,professional,2020-10-05,2021-10-11,,nadia.martin28@hvu.example
+S00611,Choi,Su-bin,,,,1963-06-13,MED,academic,2019-06-02,,,su.choi29@hvu.example
+S00612,Doyle,Grace S,,,,1958-08-22,MED,professional,2012-07-24,,,grace.doyle30@hvu.example
+S00613,Wang,Xiuxin,王秀欣,,,1982-09-23,CSC,academic,2018-03-06,2026-02-28,,xiuxin.wang31@hvu.example
+S00614,Chan,Tat Man,陈达敏,,,1964-03-05,LAN,academic,2013-06-30,2015-03-19,,tat.chan32@hvu.example
+S00615,Lindqvist,James S,,,,1976-12-07,ADM,professional,2005-08-02,2016-10-13,,james.lindqvist33@hvu.example
+S00616,Su,Hsuan-t'ing,苏轩婷,,,1959-07-29,CHM,academic,2012-07-15,,0000-0000-8534-7900,hsuan.su34@hvu.example
+S00617,Hon,Ming Ho,韩明浩,Karen,,1987-10-11,MTH,professional,2007-09-22,,,ming.hon35@hvu.example
+S00618,Rahman,Tobias,,,,1994-10-07,EDU,professional,2012-03-24,,,tobias.rahman36@hvu.example
+S00619,Wang,Pinghui,王平慧,,,1958-06-03,CHM,professional,2012-08-22,,,pinghui.wang37@hvu.example
+S00620,Jiang,Xiajun,江霞俊,,,1961-07-27,BIO,academic,2009-07-01,,0000-0000-6321-9334,xiajun.jiang38@hvu.example
+S00621,Nguyen,Thi Anh,Nguyễn Thị Anh,,,1988-10-08,ADM,professional,2010-12-27,,,anh.nguyen39@hvu.example
+S00622,Cheung,Lai Yiu,张丽耀,,,1979-04-24,ENG,academic,2014-10-28,,0000-0000-6615-6228,lai.cheung40@hvu.example
+S00623,Leung,Ming Kwong,梁明光,Irene,,1993-08-15,LAN,academic,2017-03-24,,,ming.leung41@hvu.example
+S00624,Tsang,Yiu Siu,曾耀小,,,1993-02-26,ECO,academic,2011-07-07,,,yiu.tsang42@hvu.example
+S00625,Lau,Man Man,刘文敏,,,1989-09-01,MED,academic,2012-12-21,,,man.lau43@hvu.example
+S00626,Xu,Yingchao,徐颖超,,,1964-07-17,ADM,professional,2025-07-21,,,yingchao.xu44@hvu.example
+S00627,Zhao,Yanjing,赵艳静,,,1976-10-04,BIO,professional,2009-07-31,,,yanjing.zhao45@hvu.example
+S00628,Kwok,Sau Sze,郭秀思,Alan,,1984-06-25,ENG,professional,2013-11-09,,,sau.kwok46@hvu.example
+S00629,Quinn,Mark M,,,,1959-10-27,LAN,professional,2016-07-19,,,mark.quinn47@hvu.example
+S00630,Pham,Thi Bao,Phạm Thị Bảo,,,1985-04-20,CSC,academic,2024-10-04,,0000-0000-6574-495X,bao.pham48@hvu.example
+S00631,Tong,Wing Ting,唐颖婷,,,1979-04-15,LAN,academic,2023-07-18,2024-08-24,,wing.tong49@hvu.example
+S00632,Keane,Thomas R,,,,1979-04-18,ADM,professional,2023-02-15,,,thomas.keane50@hvu.example
+S00633,Tse,Lai Mei,谢丽美,,,1972-10-10,ENG,academic,2024-10-28,,0000-0000-1370-2977,lai.tse51@hvu.example
+S00634,Liu,Lan-chien,刘兰建,,,1971-09-12,MED,academic,2009-09-05,,,lan.liu52@hvu.example
+S00635,Tsang,Ching Yiu,曾静耀,,,1968-06-24,MTH,academic,2017-11-01,,0000-0000-2082-1237,ching.tsang53@hvu.example
+S00636,MacDonald,Nadia S,,,,1980-08-27,CSC,academic,2018-03-17,,,nadia.macdonald54@hvu.example
+S00637,Nguyen,Van Dung,Nguyễn Văn Dũng,,,1981-03-17,BIO,academic,2006-10-03,,,dung.nguyen55@hvu.example
+S00638,Tsui,Wing Wing,徐颖颖,,,1993-06-04,CSC,academic,2015-06-04,,,wing.tsui56@hvu.example
+S00639,Lo,Yun-yu,罗云雨,,,1977-11-16,EDU,academic,2012-10-12,,0000-0000-6130-3268,yun.lo57@hvu.example
+S00640,Young,Laura,,,,1985-08-29,CSC,professional,2014-05-25,,,laura.young58@hvu.example
+S00641,Cao,Jieying,曹杰英,,,1960-03-23,MED,academic,2010-03-12,,0000-0000-1227-5600,jieying.cao59@hvu.example
+S00642,Pang,Wing Kwong,彭颖光,,,1989-09-13,ENG,academic,2019-10-17,,0000-0000-0843-1869,wing.pang60@hvu.example
+S00643,Leung,Wing Chak,梁永泽,Vivian,,1960-02-24,CHM,academic,2024-05-20,,0000-0000-5065-0723,wing.leung61@hvu.example
+S00644,Guo,Xinpeng,郭欣鹏,,,1986-03-12,EDU,academic,2007-02-21,,0000-0000-3471-1370,xinpeng.guo62@hvu.example
+S00645,Novak,Elizabeth,,,,1995-05-31,MED,academic,2007-12-13,,,elizabeth.novak63@hvu.example
+S00646,Keane,Elizabeth M,,,,1973-08-27,MTH,academic,2016-06-13,,,elizabeth.keane64@hvu.example
+S00647,Ko,Keung Ming,高强明,,,1969-08-04,EDU,academic,2008-10-05,,0000-0000-2577-3334,keung.ko65@hvu.example
+S00648,Jiang,Zijun,江子俊,Eric,,1987-09-18,ECO,academic,2021-09-21,,0000-0000-2818-6557,zijun.jiang66@hvu.example
+S00649,Xu,Xiana,许霞娜,,,1996-09-27,BIO,academic,2017-03-27,,,xiana.xu67@hvu.example
+S00650,Wei,Yanwen,魏艳文,,,1978-08-29,CHM,academic,2015-02-14,2025-11-06,,yanwen.wei68@hvu.example
+S00651,Nolan,Fiona M,,,,1991-03-20,BIO,academic,2022-04-18,,0000-0000-2719-1477,fiona.nolan69@hvu.example
+S00652,Ingram,Hannah,,,,1971-11-15,CSC,professional,2012-08-18,,,hannah.ingram70@hvu.example
+S00653,Young,Peter,,,,1967-03-21,MED,academic,2007-06-04,,0000-0000-7177-4338,peter.young71@hvu.example
+S00654,Cho,Eunji,,,,1977-02-25,LAN,academic,2005-02-05,,0000-0000-1353-8329,eunji.cho72@hvu.example
+S00655,Tian,Ningyu,田宁雨,,,1986-03-09,CSC,academic,2007-05-24,,,ningyu.tian73@hvu.example
+S00656,Silva,Emma D,,,,1966-06-13,EDU,academic,2024-11-24,,,emma.silva74@hvu.example
+S00657,Murphy,Stefan,,,,1963-01-03,PHY,academic,2013-03-28,,,stefan.murphy75@hvu.example
+S00658,Wong,Wing Ming,王颖明,Peter,,1982-08-17,ECO,academic,2010-05-11,,,wing.wong76@hvu.example
+S00659,Hartley,Sarah B,,,,1981-11-05,BIO,academic,2024-03-24,,0000-0000-4827-8758,sarah.hartley77@hvu.example
+S00660,Tang,Yu-han,唐玉涵,,,1983-06-16,LAN,academic,2016-03-01,,,yu.tang78@hvu.example
+S00661,Ma,Pingying,马平颖,,,1973-04-28,EDU,academic,2022-01-05,,,pingying.ma79@hvu.example
+S00662,Hartley,Emma S,,,,1972-09-30,BIO,professional,2010-06-23,,,emma.hartley80@hvu.example
+S00663,Wu,Yan Ching,胡欣静,,,1985-06-04,EDU,academic,2007-12-24,,,yan.wu81@hvu.example
+S00664,Kang,Hyun-woo,,,,1985-06-20,PHY,professional,2016-11-21,,,hyun.kang82@hvu.example
+S00665,Nolan,Elena E,,,,1979-07-14,PHY,academic,2023-02-20,,0000-0000-4560-1206,elena.nolan83@hvu.example
+S00666,White,David,,,,1959-06-11,BIO,academic,2009-05-07,2014-02-12,0000-0000-8372-9059,david.white84@hvu.example
+S00667,Yang,Silan,杨思兰,,,1981-12-13,LAN,academic,2012-09-14,2021-05-27,0000-0000-2832-1288,silan.yang85@hvu.example
+S00668,Shi,Pingchao,石平超,,,1993-11-07,MTH,academic,2015-05-17,,0000-0000-0314-6217,pingchao.shi86@hvu.example
+S00669,Ting,Yiu Ching,丁耀晴,Kevin,,1963-11-13,EDU,academic,2014-09-02,,,yiu.ting87@hvu.example
+S00670,Lee,Chanwook,,,,1988-02-09,BIO,academic,2025-09-27,,0000-0000-8737-2675,chanwook.lee88@hvu.example
+S00671,Nguyen,Thi Long,Nguyễn Thị Long,,,1963-02-06,BIO,academic,2009-07-14,,,long.nguyen89@hvu.example
+S00672,Xia,Pengxuan,夏鹏轩,Vivian,,1958-10-16,EDU,academic,2025-08-28,2026-09-09,,pengxuan.xia90@hvu.example
+S00673,Luk,Yan Wing,陆欣永,,,1988-02-03,PHY,academic,2015-07-16,,,yan.luk91@hvu.example
+S00674,Cheung,Ling Ho,张玲浩,,,1958-04-05,MED,academic,2017-03-13,2020-06-13,,ling.cheung92@hvu.example
+S00675,Carter,Lucas R,,,,1967-09-07,LAN,academic,2016-06-28,,,lucas.carter93@hvu.example
+S00676,Tan,Sigui,谭思桂,,,1984-12-08,MTH,academic,2005-01-02,,,sigui.tan94@hvu.example
+S00677,Chen,Hao,陈浩,,,1980-12-13,LAN,academic,2005-11-25,,,hao.chen95@hvu.example
+S00678,Lee,Ming-ying,李明颖,Kevin,,1967-11-16,CSC,academic,2006-08-03,,,ming.lee96@hvu.example
+S00679,Zeng,Fangwen,曾芳文,,,1963-12-11,ECO,academic,2013-09-26,,,fangwen.zeng0@hvu.example
+S00680,Cheung,Chi Hoi,张志海,,,1969-04-25,ECO,academic,2019-06-15,,0000-0000-0814-6822,chi.cheung1@hvu.example
+S00681,Lai,Yunjun,赖云军,Ivan,,1959-08-13,ENG,academic,2013-10-02,,,yunjun.lai2@hvu.example
+S00682,Kwok,Man Ling,郭敏玲,Irene,,1994-07-16,LAN,academic,2006-02-02,,,man.kwok3@hvu.example
+S00683,Jung,Joon-ho,,,,1960-08-30,ECO,academic,2018-10-07,,0000-0000-4951-6543,joon.jung4@hvu.example
+S00684,Tran,Thi Lan,Trần Thị Lan,,,1985-11-25,PHY,academic,2017-02-07,,,lan.tran5@hvu.example
+S00685,Ferrari,Julia,,,,1964-02-07,CSC,academic,2006-03-04,,0000-0000-0363-1730,julia.ferrari6@hvu.example
+S00686,Cheung,Lai Wing,张丽颖,Peter,,1980-11-09,BIO,academic,2014-06-24,,,lai.cheung7@hvu.example
+S00687,Deng,Jianing,邓佳宁,,,1961-09-26,CHM,academic,2015-02-02,2021-05-29,0000-0000-6066-984X,jianing.deng8@hvu.example
+S00688,He,Xiujia,何秀佳,,,1961-02-14,MED,professional,2013-12-13,,,xiujia.he9@hvu.example
+S00689,Wong,Wah Chak,黄华泽,Vivian,,1966-06-11,LAN,academic,2022-06-07,2024-04-17,,wah.wong10@hvu.example
+S00690,Yoon,Hyun-woo,,,,1975-06-01,MTH,academic,2009-06-23,,,hyun.yoon11@hvu.example
+S00691,Wong,Cheuk Cheuk,王卓卓,,,1996-09-30,CHM,professional,2006-02-19,,,cheuk.wong12@hvu.example
+S00692,Yang,Hai-chih,杨海志,,,1978-03-08,CHM,academic,2026-02-01,,,hai.yang13@hvu.example
+S00693,Shin,Seo-yeon,,,,1972-07-14,LAN,professional,2015-11-01,,,seo.shin14@hvu.example
+S00694,Liu,Yanyu,刘燕宇,,,1987-09-23,ENG,academic,2008-04-20,,0000-0000-4766-1165,yanyu.liu15@hvu.example
+S00695,Zhang,Mingguo,张明国,,,1980-12-04,LAN,academic,2008-02-09,,0000-0000-4833-924X,mingguo.zhang16@hvu.example
+S00696,Xu,Lanxiao,徐兰晓,,,1970-01-18,PHY,academic,2015-06-26,,0000-0000-5890-4185,lanxiao.xu17@hvu.example
+S00697,Jensen,Katherine L,,,,1968-01-30,ECO,academic,2012-04-15,2023-08-10,0000-0000-8795-8473,katherine.jensen18@hvu.example
+S00698,Chou,Hui-hsuan,周慧轩,Ivan,,1982-08-24,EDU,academic,2016-11-04,,,hui.chou19@hvu.example
+S00699,Sung,Keung Yee,宋强宜,,,1973-02-11,LAN,academic,2005-10-10,,0000-0000-8492-899X,keung.sung20@hvu.example
+S00700,Wu,Yingyan,吴颖燕,,,1988-02-23,LAN,academic,2026-01-02,2026-10-19,,yingyan.wu21@hvu.example
+S00701,Yan,Yan,严燕,,,1976-06-20,BIO,academic,2007-09-28,2009-12-06,,yan.yan22@hvu.example
+S00702,Janssen,Emma,,,,1960-12-11,MED,academic,2019-12-30,,0000-0000-2106-4207,emma.janssen23@hvu.example
+S00703,Wang,Ying-kang,王英刚,,,1987-09-08,ENG,academic,2017-12-21,2018-11-15,,ying.wang24@hvu.example
+S00704,Robinson,Hannah M,,,,1974-04-26,LAN,academic,2009-06-19,,,hannah.robinson25@hvu.example
+S00705,Tsui,Ch'en-lung,崔晨龙,Winnie,,1983-12-03,LAN,academic,2008-11-12,,0000-0000-6323-6695,chen.tsui26@hvu.example
+S00706,Taylor,Anna,,,,1970-12-21,ECO,academic,2007-04-28,,0000-0000-9971-9445,anna.taylor27@hvu.example
+S00707,Yang,Feiwei,杨飞伟,,,1970-12-29,CHM,academic,2021-08-13,,,feiwei.yang28@hvu.example
+S00708,Pan,Lung-ssu,潘龙思,,,1978-01-17,ECO,academic,2022-09-29,2023-11-05,0000-0000-0444-4929,lung.pan29@hvu.example
+S00709,Ho,Ho Kam,何浩锦,,,1986-07-19,PHY,academic,2009-12-18,2013-08-17,0000-0000-4271-3958,ho.ho30@hvu.example
+S00710,Jung,Da-hye,,,,1974-06-30,MED,academic,2018-08-09,,,da.jung31@hvu.example
+S00711,Osborne,Nadia,,,,1985-08-26,LAN,academic,2022-06-27,,0000-0000-8782-4969,nadia.osborne32@hvu.example
+S00712,Wang,Hai-t'ing,王海婷,Ada,,1987-07-26,CSC,academic,2009-10-18,,,hai.wang33@hvu.example
+S00713,Yang,Zhiimn,杨志敏,,,1961-12-17,EDU,academic,2022-09-07,,0000-0000-4189-534X,zhimin.yang34@hvu.example
+S00714,Pan,Yu-t'ao,潘玉涛,,,1977-09-04,CSC,academic,2013-02-12,,,yu.pan35@hvu.example
+S00715,Chan,Ming Man,陈明敏,,,1978-05-03,ENG,academic,2022-02-09,,0000-0000-2013-9860,ming.chan36@hvu.example
+S00716,Ding,Jiahai,丁佳海,,,1978-07-05,ECO,academic,2006-04-26,,,jiahai.ding37@hvu.example
+S00717,Tran,Minh Long,Trần Minh Long,,,1975-04-03,LAN,academic,2017-08-26,,,long.tran38@hvu.example
+S00718,Zheng,Yun,郑云,,,1960-05-09,LAN,academic,2009-08-18,,0000-0000-5695-5237,yun.zheng39@hvu.example
+S00719,Wong,Chi Man,王志敏,Tony,,1989-07-02,CSC,academic,2007-10-17,,0000-0000-4314-8364,chi.wong40@hvu.example
+S00720,Situ,Guizi,司徒桂子,,,1966-04-01,LAN,professional,2023-06-26,,,guizi.situ41@hvu.example
+S00721,Kaur,Elizabeth S,,,,1983-09-06,ECO,academic,2022-05-11,2026-03-14,,elizabeth.kaur42@hvu.example
+S00722,Wright,Mark M,,,,1993-12-04,BIO,academic,2013-09-28,,0000-0000-5427-4788,mark.wright43@hvu.example
+S00723,Wong,Chak Tin,王泽天,Alan,,1959-10-11,LAN,academic,2010-06-05,,0000-0000-7989-1432,chak.wong44@hvu.example
+S00724,Wan,Wah Tin,温华天,,,1963-02-11,MED,academic,2020-08-22,,0000-0000-2523-6475,wah.wan45@hvu.example
+S00725,Jung,Sang-hoon,,,,1987-11-30,CHM,academic,2024-06-18,,0000-0000-3321-6802,sang.jung46@hvu.example
+S00726,Yeung,Sze Tsz,杨诗子,,,1992-09-10,EDU,professional,2010-05-21,,,sze.yeung47@hvu.example
+S00727,Edwards,Jennifer,,,,1981-12-20,CSC,professional,2014-11-03,,,jennifer.edwards48@hvu.example
+S00728,Łukasik,Sophie B,,,,1989-07-17,CSC,academic,2008-07-29,,,sophie.ukasik49@hvu.example
+S00729,Wong,Mei Ming,王美明,Amy,,1996-11-14,ADM,professional,2022-04-27,,,mei.wong50@hvu.example
+S00730,Wang,Zhichao,王志超,,,1971-07-18,CHM,academic,2022-11-14,,0000-0000-8634-7697,zhichao.wang51@hvu.example
+S00731,Wang,Qiyun,王琪云,,,1985-04-12,ADM,professional,2025-03-04,,,qiyun.wang52@hvu.example
+S00732,Tsang,Chun Ching,曾俊静,,,1963-04-13,MTH,academic,2020-11-19,2026-01-29,0000-0000-6057-3362,chun.tsang53@hvu.example
+S00733,Fan,Yuyu,范宇雨,,,1985-03-23,BIO,professional,2005-07-24,2025-08-14,,yuyu.fan54@hvu.example
+S00734,Wong,Chi Ching,王志晴,,,1975-05-11,MTH,academic,2015-09-10,,,chi.wong55@hvu.example
+S00735,Hu,Mingjie,胡明杰,,,1975-02-23,PHY,academic,2009-11-13,,0000-0000-5222-6731,mingjie.hu56@hvu.example
+S00736,Suen,Wai Man,孙伟文,,,1980-04-10,LAN,academic,2024-02-23,,,wai.suen57@hvu.example
+S00737,Yau,Tak Long,邱德朗,,,1972-07-31,MTH,academic,2023-03-10,,0000-0000-7548-8814,tak.yau58@hvu.example
+S00738,Wong,Long Ka,王朗家,,,1995-07-24,PHY,academic,2019-03-31,,,long.wong59@hvu.example
+S00739,Jiang,Yihui,蒋怡慧,,,1965-01-07,EDU,academic,2016-01-09,,,yihui.jiang60@hvu.example
+S00740,Xiao,Liyong,萧丽勇,,,1958-01-12,MTH,academic,2005-04-07,,0000-0000-1741-4796,liyong.xiao61@hvu.example
+S00741,Sutherland,Lucy,,,,1988-02-10,LAN,academic,2020-09-08,,,lucy.sutherland62@hvu.example
+S00742,Silva,Victor S,,,,1992-06-09,LAN,academic,2013-02-07,,0000-0000-3788-7961,victor.silva63@hvu.example
+S00743,Zhang,Qizi,张琪子,,,1978-08-04,CSC,academic,2005-09-07,,0000-0000-4740-9445,qizi.zhang64@hvu.example
+S00744,Chao,Wen-ning,赵文宁,,,1979-09-02,MTH,academic,2016-08-16,,0000-0000-9831-7428,wen.chao65@hvu.example
+S00745,Lam,Sze Sze,林思诗,,,1995-12-11,CSC,academic,2023-03-29,,0000-0000-4772-0698,sze.lam66@hvu.example
+S00746,Horvath,Helen B,,,,1970-06-04,LAN,professional,2024-06-01,,,helen.horvath67@hvu.example
+S00747,Brown,Tobias,,,,1966-06-03,ENG,academic,2007-08-14,,,tobias.brown68@hvu.example
+S00748,Rossi,Matthew,,,,1995-05-23,ADM,professional,2011-03-09,,,matthew.rossi69@hvu.example
+S00749,Ching,Chun Sze,程振诗,Raymond,,1991-09-20,CHM,academic,2014-08-09,,0000-0000-8620-6771,chun.ching70@hvu.example
+S00750,Bennett,Sarah,,,,1982-10-04,EDU,professional,2017-04-12,,,sarah.bennett71@hvu.example
+S00751,Harris,Nadia,,,,1985-10-25,PHY,academic,2018-10-12,,0000-0000-6003-3091,nadia.harris72@hvu.example
+S00752,Yang,Yu,杨雨,,,1992-07-19,LAN,academic,2018-10-29,,0000-0000-3528-9271,yu.yang73@hvu.example
+S00753,Cheung,Yee Yan,张宜欣,Vivian,,1994-02-08,LAN,academic,2006-10-29,,0000-0000-8580-5879,yee.cheung74@hvu.example
+S00754,O'Brien,Mark B,,,,1983-05-15,CHM,academic,2009-04-01,,0000-0000-7540-5767,mark.obrien75@hvu.example
+S00755,Song,Chao,宋超,,,1982-09-18,MTH,academic,2014-07-30,2024-08-29,,chao.song76@hvu.example
+S00756,Ng,Ching Yiu,吴静耀,,,1994-01-06,EDU,academic,2010-11-08,,0000-0000-8624-9341,ching.ng77@hvu.example
+S00757,Hughes,Laura,,,,1974-01-14,MTH,academic,2018-05-17,,0000-0000-5816-0745,laura.hughes78@hvu.example
+S00758,Lü,Qizhi,吕琪志,,,1963-08-23,CSC,academic,2012-05-29,,0000-0000-8794-9788,qizhi.lu79@hvu.example
+S00759,Tsao,Chih-yang,曹志洋,,,1989-01-15,ENG,academic,2011-11-02,,0000-0000-8772-8870,chih.tsao80@hvu.example
+S00760,Zeng,Jingli,曾静丽,,,1958-10-09,CSC,professional,2005-12-27,,,jingli.zeng81@hvu.example
+S00761,Tai,Ka Mei,戴家美,,,1966-02-18,ECO,academic,2007-04-06,,,ka.tai82@hvu.example
+S00762,Chow,Tak Man,周德敏,Raymond,,1961-10-31,ADM,professional,2006-03-19,,,tak.chow83@hvu.example
+S00763,Shin,Donghyun,,,,1969-06-15,ECO,academic,2006-04-16,,0000-0000-8061-3800,donghyun.shin84@hvu.example
+S00764,Yeung,Siu Tak,杨小德,Peter,,1990-10-24,ADM,professional,2025-02-17,,,siu.yeung85@hvu.example
+S00765,Kao,Hua-yu,高华雨,Kevin,,1974-07-19,ENG,academic,2020-05-12,,0000-0000-1025-3432,hua.kao86@hvu.example
+S00766,Pan,Yanyan,潘艳艳,,,1973-02-20,MTH,professional,2011-02-15,,,yanyan.pan87@hvu.example
+S00767,Huang,Hanyang,黄涵洋,,,1974-02-06,LAN,academic,2011-08-14,,,hanyang.huang88@hvu.example
+S00768,Wang,Jieting,王杰婷,,,1974-10-20,ECO,academic,2018-09-17,,,jieting.wang89@hvu.example
+S00769,Nguyen,Thi Hung,Nguyễn Thị Hùng,,,1966-05-20,CHM,academic,2022-01-17,,0000-0000-4707-2926,hung.nguyen90@hvu.example
+S00770,Xu,Yongxia,许勇霞,,,1961-05-06,ENG,academic,2024-04-03,,0000-0000-5594-8262,yongxia.xu91@hvu.example
+S00771,Doyle,Tobias,,,,1986-03-07,EDU,academic,2011-06-28,,0000-0000-0961-7104,tobias.doyle92@hvu.example
+S00772,Ho,Chun-yen,何军艳,,,1971-04-21,CSC,academic,2022-07-05,,,chun.ho93@hvu.example
+S00773,Petrov,Helen,,,,1961-09-21,ENG,academic,2017-07-27,,0000-0000-0712-9051,helen.petrov94@hvu.example
+S00774,He,Pengfang,何鹏芳,,,1972-11-19,PHY,academic,2011-06-30,,,pengfang.he95@hvu.example
+S00775,Murphy,Victor,,,,1965-04-27,ENG,academic,2014-02-06,,0000-0000-6450-8912,victor.murphy96@hvu.example
+S00776,Vaughan,Simon R,,,,1969-11-30,LAN,academic,2022-08-12,,0000-0000-3865-3200,simon.vaughan0@hvu.example
+S00777,Yeung,Ching Lai,杨晴丽,Vincent,,1988-01-05,BIO,professional,2018-09-11,,,ching.yeung1@hvu.example
+S00778,Kowalski,Henrik E,,,,1978-03-15,CSC,academic,2010-12-10,,0000-0000-0452-8022,henrik.kowalski2@hvu.example
+S00779,Wilson,Stefan,,,,1982-01-01,EDU,academic,2010-05-01,,,stefan.wilson3@hvu.example
+S00780,Leung,Kwok Ching,梁国静,,,1961-11-26,LAN,academic,2012-12-22,,,kwok.leung4@hvu.example
+S00781,Wong,Siu Ming,王小明,Ada,,1968-10-26,PHY,professional,2024-12-08,,,siu.wong5@hvu.example
+S00782,Suen,Kwong Man,孙光文,Jason,,1967-06-12,BIO,academic,2019-04-27,,,kwong.suen6@hvu.example
+S00783,Nguyen,Minh Phuong,Nguyễn Minh Phương,,,1959-10-23,BIO,academic,2009-10-11,,0000-0000-5800-2042,phuong.nguyen7@hvu.example
+S00784,Müller,Richard M,,,,1958-02-19,EDU,academic,2023-02-12,,,richard.muller8@hvu.example
+S00785,Zhu,Weipeng,朱伟鹏,,,1988-05-08,MTH,academic,2022-03-30,,0000-0000-3306-604X,weipeng.zhu9@hvu.example
+S00786,Li,Minpeng,李敏鹏,,,1961-03-05,MTH,academic,2021-02-17,,,minpeng.li10@hvu.example
+S00787,Xu,Fei,徐飞,,,1972-06-04,ADM,professional,2008-04-11,,,fei.xu11@hvu.example
+S00788,Cheung,Ching Man,张晴敏,,,1974-11-21,PHY,professional,2005-07-09,,,ching.cheung12@hvu.example
+S00789,Tsui,Yiu Ting,徐耀婷,,,1986-09-29,MED,academic,2006-07-07,,,yiu.tsui13@hvu.example
+S00790,Wong,Tak Wah,王德华,,,1958-12-11,MTH,academic,2023-04-13,,,tak.wong14@hvu.example
+S00791,Chen,Hsiao-chun,陈晓军,Kevin,,1972-10-07,LAN,academic,2014-10-15,2019-05-08,,hsiao.chen15@hvu.example
+S00792,Lui,Siu Man,雷小敏,Peter,,1958-01-02,EDU,academic,2019-04-26,2020-12-31,0000-0000-5619-0617,siu.lui16@hvu.example
+S00793,Moreau,Margaret,,,,1980-03-12,MTH,professional,2007-06-15,2021-12-07,,margaret.moreau17@hvu.example
+S00794,Tung,Ting Ching,董婷静,Vivian,,1992-08-12,CHM,academic,2026-06-16,,0000-0000-5461-8464,ting.tung18@hvu.example
+S00795,Le,Duc Nam,Lê Đức Nam,,,1959-02-21,LAN,academic,2016-03-09,,,nam.le19@hvu.example
+S00796,Murphy,Helen,,,,1974-12-26,ENG,academic,2026-02-11,,0000-0000-3074-2700,helen.murphy20@hvu.example
+S00797,Tung,Chun Ka,董振嘉,Joyce,,1962-05-15,BIO,academic,2022-02-15,,0000-0000-6867-7094,chun.tung21@hvu.example
+S00798,Kuan,Ming-ying,关明颖,,,1977-01-26,MED,professional,2009-03-02,,,ming.kuan22@hvu.example
+S00799,Guo,Xuanyan,郭轩艳,,,1994-12-06,MED,academic,2021-01-08,,0000-0000-0670-6160,xuanyan.guo23@hvu.example
+S00800,Chen,Fangyi,陈芳怡,,,1985-12-12,CSC,academic,2006-08-06,,,fangyi.chen24@hvu.example
+S00801,Chan,Ching Keung,陈晴强,,,1988-05-25,MTH,academic,2005-09-25,2019-07-10,0000-0000-8614-446X,ching.chan25@hvu.example
+S00802,Lee,Ka Yan,李家欣,Tony,,1985-12-13,ENG,academic,2020-03-27,,0000-0000-0486-6013,ka.lee26@hvu.example
+S00803,Yang,Hanyu,杨涵雨,,,1961-11-01,EDU,academic,2012-06-28,,,hanyu.yang27@hvu.example
+S00804,Wong,Tin Yiu,王天耀,,,1981-11-21,CSC,academic,2006-06-24,,0000-0000-1526-4245,tin.wong28@hvu.example
+S00805,Liu,Hsia-chieh,刘霞杰,,,1963-04-24,ENG,academic,2007-05-14,,0000-0000-4082-8532,hsia.liu29@hvu.example
+S00806,Li,Hua,李华,Sharon,,1974-06-07,MTH,academic,2016-10-28,,,hua.li30@hvu.example
+S00807,Liu,Zi,刘梓,,,1970-06-29,MED,academic,2013-10-12,,0000-0000-1195-5145,zi.liu31@hvu.example
+S00808,García,James,,,,1965-07-22,ECO,academic,2019-01-31,,,james.garcia32@hvu.example
+S00809,Liu,Longyang,刘龙洋,Ada,,1994-03-04,MED,professional,2022-10-06,2023-07-01,,longyang.liu33@hvu.example
+S00810,Song,Pengming,宋鹏明,,,1964-05-23,MED,academic,2020-01-07,,0000-0000-9144-5769,pengming.song34@hvu.example
+S00811,Vaughan,Sarah,,,,1979-04-25,BIO,academic,2022-01-22,,0000-0000-4046-357X,sarah.vaughan35@hvu.example
+S00812,Jung,Min-jun,,,,1966-08-09,ENG,professional,2013-12-12,,,min.jung36@hvu.example
+S00813,Ha,Wing Ming,夏永明,,,1977-12-16,ECO,academic,2025-11-28,2026-06-17,,wing.ha37@hvu.example
+S00814,Dang,Thi Long,Đặng Thị Long,,,1971-12-22,CHM,academic,2019-10-29,,0000-0000-9358-0251,long.dang38@hvu.example
+S00815,Lewis,Helen,,,,1994-03-18,ENG,academic,2005-06-22,,,helen.lewis39@hvu.example
+S00816,Liao,Guijia,廖桂嘉,,,1992-01-23,ENG,professional,2014-02-13,,,guijia.liao40@hvu.example
+S00817,Li,Xuanyu,李轩宇,,,1963-02-26,ENG,academic,2011-08-09,,0000-0000-6939-8863,xuanyu.li41@hvu.example
+S00818,Tang,I-fang,唐怡芳,Vivian,,1974-01-30,BIO,academic,2005-05-22,,,i.tang42@hvu.example
+S00819,Chan,Ching Chun,陈晴振,Irene,,1984-11-11,PHY,academic,2011-11-14,,0000-0000-6295-1611,ching.chan43@hvu.example
+S00820,Huang,Guiying,黄桂英,,,1992-10-26,CHM,academic,2008-03-13,,,guiying.huang44@hvu.example
+S00821,Bui,Van Hieu,Bùi Văn Hiếu,,,1969-01-27,MED,academic,2019-05-29,,,hieu.bui45@hvu.example
+S00822,O'Brien,Paul,,,,1963-06-17,EDU,professional,2021-06-03,,,paul.obrien46@hvu.example
+S00823,Tran,Van Bao,Trần Văn Bảo,,,1974-07-21,MTH,academic,2018-10-30,,,bao.tran47@hvu.example
+S00824,Sutherland,Amelia,,,,1988-02-18,BIO,academic,2008-08-09,,,amelia.sutherland48@hvu.example
+S00825,Wong,Mei Yan,王美欣,Eric,,1988-10-10,EDU,academic,2015-05-27,,,mei.wong49@hvu.example
+S00826,Fischer,Jennifer,,,,1985-11-02,ADM,professional,2010-01-15,2011-02-23,,jennifer.fischer50@hvu.example
+S00827,Rahman,Laura E,,,,1971-10-04,EDU,academic,2021-10-09,,0000-0000-2793-9422,laura.rahman51@hvu.example
+S00828,Sung,Tin Sze,宋天诗,Jason,,1987-12-12,CSC,academic,2009-06-23,,0000-0000-5895-3403,tin.sung52@hvu.example
+S00829,Laurent,Michael A,,,,1971-10-17,ECO,academic,2021-02-10,,0000-0000-7944-3533,michael.laurent53@hvu.example
+S00830,Dong,Yuyun,董雨云,,,1986-01-09,LAN,academic,2011-08-25,,0000-0000-3290-6932,yuyun.dong54@hvu.example
+S00831,Lu,Najie,卢娜杰,,,1971-05-02,EDU,academic,2012-04-02,,,najie.lu55@hvu.example
+S00832,Tang,Jiaqiang,唐嘉强,,,1981-12-21,PHY,academic,2011-01-03,,,jiaqiang.tang56@hvu.example
+S00833,Ho,Thi Khoa,Hồ Thị Khoa,,,1994-10-17,MED,professional,2013-02-22,,,khoa.ho57@hvu.example
+S00834,Walker,Victor J,,,,1964-12-23,EDU,academic,2005-12-24,,0000-0000-0216-9791,victor.walker58@hvu.example
+S00835,Lindqvist,Elena R,,,,1991-03-03,PHY,academic,2005-07-03,,,elena.lindqvist59@hvu.example
+S00836,Wang,Fangzi,王芳梓,,,1987-07-04,EDU,academic,2022-12-09,2024-07-28,,fangzi.wang60@hvu.example
+S00837,Lee,Kwok Wing,李国永,,,1989-08-01,PHY,academic,2013-02-22,2020-05-30,,kwok.lee61@hvu.example
+S00838,Tsui,Ho Sau,徐浩秀,,,1994-04-02,LAN,academic,2018-07-25,2020-06-23,,ho.tsui62@hvu.example
+S00839,Li,Yanpeng,李燕鹏,,,1963-08-03,ENG,academic,2007-03-16,2013-11-05,0000-0000-9214-2532,yanpeng.li63@hvu.example
+S00840,Lindqvist,Simon,,,,1961-04-15,CSC,professional,2009-02-08,2018-01-16,,simon.lindqvist64@hvu.example
+S00841,Le,Thi Minh,Lê Thị Minh,,,1992-10-10,CSC,academic,2018-01-15,,0000-0000-4890-5504,minh.le65@hvu.example
+S00842,Lui,Wing Ling,吕永玲,,,1986-04-18,ADM,professional,2013-04-01,,,wing.lui66@hvu.example
+S00843,Zhang,Leili,张磊丽,Cindy,,1992-08-28,EDU,academic,2010-03-15,,,leili.zhang67@hvu.example
+S00844,Sutherland,Katherine E,,,,1962-03-22,LAN,academic,2006-05-12,2018-05-17,,katherine.sutherland68@hvu.example
+S00845,Lo,Kuei-hao,罗桂浩,,,1960-02-23,CSC,academic,2008-06-12,,0000-0000-1483-7961,kuei.lo69@hvu.example
+S00846,Carter,Anna,,,,1972-06-12,LAN,academic,2008-03-10,,0000-0000-8777-2927,anna.carter70@hvu.example
+S00847,Lee,Ch'en-han,李晨涵,,,1983-08-20,CSC,academic,2015-11-30,2018-04-19,,chen.lee71@hvu.example
+S00848,Szu-tu,Wei-p'eng,司徒伟鹏,Ada,,1977-06-14,EDU,academic,2008-08-20,2015-10-27,0000-0000-3771-0672,wei.szutu72@hvu.example
+S00849,White,Victor M,,,,1996-11-21,PHY,academic,2009-02-14,,0000-0000-4590-9198,victor.white73@hvu.example
+S00850,Choi,Jae-won,,,,1982-03-02,BIO,academic,2021-05-22,,0000-0000-7477-5440,jae.choi74@hvu.example
+S00851,Robinson,Hannah,,,,1985-03-13,ECO,academic,2023-07-28,,,hannah.robinson75@hvu.example
+S00852,MacDonald,Margaret D,,,,1971-05-30,MTH,academic,2013-02-09,,,margaret.macdonald76@hvu.example
+S00853,Li,Yuping,李雨平,,,1985-03-18,BIO,academic,2012-01-26,,,yuping.li77@hvu.example
+S00854,Tsang,Nga Wing,曾雅颖,Cindy,,1958-09-08,ECO,professional,2021-08-25,,,nga.tsang78@hvu.example
+S00855,Wong,Nga Siu,王雅小,,,1975-10-26,EDU,academic,2020-12-30,,0000-0000-3079-4308,nga.wong79@hvu.example
+S00856,Janssen,Elizabeth,,,,1994-08-26,MTH,academic,2008-02-28,2024-11-13,,elizabeth.janssen80@hvu.example
+S00857,Robinson,Paul B,,,,1978-12-06,CSC,professional,2009-04-20,,,paul.robinson81@hvu.example
+S00858,Xu,Si,许思,,,1988-01-09,ADM,professional,2024-09-14,,,si.xu82@hvu.example
+S00859,Yuan,Yanjian,袁燕建,,,1970-07-23,MED,academic,2019-06-21,,,yanjian.yuan83@hvu.example
+S00860,Ting,Long Wah,丁朗华,Ivan,,1981-03-18,CHM,academic,2025-09-04,,0000-0000-1136-904X,long.ting84@hvu.example
+S00861,Xue,Chenzi,薛晨梓,,,1970-11-25,CSC,academic,2016-09-01,,,chenzi.xue85@hvu.example
+S00862,Green,Thomas S,,,,1959-11-03,CSC,professional,2018-11-18,,,thomas.green86@hvu.example
+S00863,Mo,Huaming,莫华明,,,1959-12-29,CSC,academic,2017-06-14,,0000-0000-9485-3450,huaming.mo87@hvu.example
+S00864,O'Brien,Elena,,,,1967-01-06,MED,academic,2018-02-18,,0000-0000-7408-755X,elena.obrien88@hvu.example
+S00865,Turner,Laura B,,,,1969-05-23,MED,academic,2010-07-22,,0000-0000-0316-4474,laura.turner89@hvu.example
+S00866,Wang,Fang,王芳,,,1992-01-11,CSC,academic,2012-10-20,,0000-0000-2330-4542,fang.wang90@hvu.example
+S00867,Duong,Thanh Huy,Dương Thanh Huy,,,1960-10-18,EDU,academic,2005-05-11,,,huy.duong91@hvu.example
+S00868,Mai,Zihai,麦梓海,Sharon,,1989-05-31,LAN,academic,2016-07-11,2023-01-15,,zihai.mai92@hvu.example
+S00869,Kam,Ka Tak,金家德,,,1972-12-08,LAN,academic,2026-06-24,,,ka.kam93@hvu.example
+S00870,Wong,Sze Sze,王诗思,,,1993-10-19,ADM,professional,2011-03-11,,,sze.wong94@hvu.example
+S00871,Yang,Hsiao-chun,杨晓俊,Kelvin,,1983-05-22,MTH,academic,2010-08-06,,,hsiao.yang95@hvu.example
+S00872,Clarke,William,,,,1968-11-05,MTH,academic,2015-11-08,,0000-0000-4614-5935,william.clarke96@hvu.example
+S00873,Bauer,Michael E,,,,1980-06-30,LAN,academic,2022-06-19,,,michael.bauer0@hvu.example
+S00874,Kowalski,Helen S,,,,1964-05-05,ECO,academic,2024-01-20,,,helen.kowalski1@hvu.example
+S00875,Li,Haoxiao,李浩晓,,,1971-08-20,MTH,professional,2023-05-11,,,haoxiao.li2@hvu.example
+S00876,Wang,Jie,王杰,,,1990-11-03,EDU,academic,2010-06-12,,,jie.wang3@hvu.example
+S00877,Osborne,Robert,,,,1970-12-13,CHM,professional,2013-12-24,,,robert.osborne4@hvu.example
+S00878,Ma,Jiafei,马嘉飞,,,1996-08-19,CSC,professional,2025-12-15,,,jiafei.ma5@hvu.example
+S00879,Chang,T'ao-chih,张涛志,,,1958-03-16,ECO,academic,2015-08-08,,,tao.chang6@hvu.example
+S00880,Chan,Wah Tsz,陈华子,Kevin,,1991-01-12,EDU,academic,2017-12-02,,0000-0000-1853-8133,wah.chan7@hvu.example
+S00881,Jensen,William,,,,1982-05-18,ADM,professional,2026-02-22,,,william.jensen8@hvu.example
+S00882,Li,Xinxia,李欣霞,,,1996-10-19,PHY,professional,2013-07-08,,,xinxia.li9@hvu.example
+S00883,Fischer,Victor L,,,,1982-06-24,PHY,academic,2012-10-12,2020-07-08,0000-0000-2121-974X,victor.fischer10@hvu.example
+S00884,Nguyen,Huu Minh,Nguyễn Hữu Minh,,,1982-09-13,CHM,academic,2019-04-21,,0000-0000-1922-8831,minh.nguyen11@hvu.example
+S00885,Xie,Qijian,谢琪建,Eric,,1983-06-04,ENG,academic,2007-03-15,,0000-0000-9865-5195,qijian.xie12@hvu.example
+S00886,Wong,Ka Wah,黄嘉华,,,1964-09-26,LAN,academic,2015-11-07,2019-12-08,0000-0000-9689-7676,ka.wong13@hvu.example
+S00887,Harris,Alexander D,,,,1982-12-19,BIO,academic,2021-05-31,,,alexander.harris14@hvu.example
+S00888,Lee,Ting Long,李婷朗,,,1985-05-24,EDU,academic,2013-11-16,,0000-0000-9066-5508,ting.lee15@hvu.example
+S00889,Bennett,James B,,,,1996-04-25,ENG,academic,2014-01-05,,0000-0000-5095-3046,james.bennett16@hvu.example
+S00890,Chan,Ka Yee,陈嘉宜,Alan,,1993-06-11,ENG,academic,2018-02-23,,0000-0000-9362-9019,ka.chan17@hvu.example
+S00891,Chen,Qiangkai,陈强凯,,,1976-04-09,EDU,academic,2010-08-17,,,qiangkai.chen18@hvu.example
+S00892,Wu,Huiwen,吴慧文,,,1976-10-05,MED,professional,2008-10-09,,,huiwen.wu19@hvu.example
+S00893,Ingram,Sarah,,,,1980-08-04,LAN,academic,2012-06-14,,,sarah.ingram20@hvu.example
+S00894,Wang,Yun,王云,,,1985-06-04,EDU,academic,2012-07-23,,,yun.wang21@hvu.example
+S00895,Chiu,Yu-lei,邱雨磊,Irene,,1985-09-30,PHY,professional,2023-09-04,,,yu.chiu22@hvu.example
+S00896,Xiao,Yuchao,萧宇超,Cindy,,1990-10-03,EDU,academic,2016-06-25,2018-10-20,0000-0000-4841-4713,yuchao.xiao23@hvu.example
+S00897,Nguyen,Ngoc Tuan,Nguyễn Ngọc Tuấn,,,1970-11-14,EDU,academic,2006-09-29,,0000-0000-4179-3191,tuan.nguyen24@hvu.example
+S00898,Feng,Jie,冯杰,,,1959-05-12,CHM,academic,2006-09-05,,0000-0000-1135-9837,jie.feng25@hvu.example
+S00899,Tsui,Sau Chi,崔秀志,,,1977-05-06,ECO,academic,2019-09-24,2023-07-03,,sau.tsui26@hvu.example
+S00900,Hu,Siying,胡思颖,,,1961-01-01,ECO,professional,2007-01-04,,,siying.hu27@hvu.example
+S00901,Janssen,Laura,,,,1975-05-15,CHM,academic,2016-10-05,,0000-0000-9129-6556,laura.janssen28@hvu.example
+S00902,Schmidt,Paul,,,,1967-03-19,CSC,academic,2006-08-16,,,paul.schmidt29@hvu.example
+S00903,Law,Tak Chi,罗德志,Ivan,,1994-11-03,EDU,academic,2012-02-02,2020-12-01,,tak.law30@hvu.example
+S00904,Vo,Van Linh,Võ Văn Linh,,,1962-09-06,PHY,academic,2010-12-03,,0000-0000-6949-5452,linh.vo31@hvu.example
+S00905,García,Hannah,,,,1984-04-29,PHY,academic,2013-12-06,,0000-0000-6202-0550,hannah.garcia32@hvu.example
+S00906,Shen,Yanglei,沈洋磊,Ivan,,1981-08-03,CSC,academic,2012-01-07,,0000-0000-4958-1599,yanglei.shen33@hvu.example
+S00907,Tsui,Chi Nga,徐志雅,Amy,,1988-08-23,LAN,academic,2018-09-28,,,chi.tsui34@hvu.example
+S00908,Müller,Thomas E,,,,1963-06-30,ECO,academic,2015-03-08,,,thomas.muller35@hvu.example
+S00909,Silva,Paul,,,,1965-10-10,ENG,academic,2024-04-08,,0000-0000-1810-0668,paul.silva36@hvu.example
+S00910,Hung,Chun Hoi,熊俊海,,,1972-09-21,PHY,professional,2016-08-27,,,chun.hung37@hvu.example
+S00911,Lee,Sau Mei,李秀美,Raymond,,1966-04-22,BIO,professional,2013-02-10,,,sau.lee38@hvu.example
+S00912,Anderson,Katherine,,,,1981-05-12,PHY,academic,2018-06-16,,,katherine.anderson39@hvu.example
+S00913,Mo,Mingzi,莫明梓,,,1991-09-16,ENG,academic,2007-04-27,,,mingzi.mo40@hvu.example
+S00914,Wright,Isabel,,,,1966-03-08,ENG,academic,2008-03-14,2026-04-28,,isabel.wright41@hvu.example
+S00915,Hsu,Li-tan,徐丽丹,,,1989-06-15,PHY,academic,2011-07-05,,,li.hsu42@hvu.example
+S00916,Gallagher,Christopher,,,,1967-02-26,MED,academic,2007-08-27,,0000-0000-5012-5937,christopher.gallagher43@hvu.example
+S00917,Rossi,Katherine R,,,,1995-03-02,EDU,academic,2025-05-30,,0000-0000-1167-1759,katherine.rossi44@hvu.example
+S00918,Zhang,Chaoyu,张超宇,,,1972-05-11,ENG,academic,2005-12-30,,0000-0000-5039-8388,chaoyu.zhang45@hvu.example
+S00919,Luo,Gangjie,罗刚杰,,,1978-12-31,ADM,professional,2014-07-17,,,gangjie.luo46@hvu.example
+S00920,Zhong,Sihai,钟思海,,,1980-07-20,MTH,academic,2021-01-01,,0000-0000-4591-5504,sihai.zhong47@hvu.example
+S00921,Schmidt,Katherine,,,,1990-01-17,BIO,academic,2007-07-21,,0000-0000-1413-1977,katherine.schmidt48@hvu.example
+S00922,Vo,Thanh Tam,Võ Thanh Tâm,,,1977-10-24,EDU,academic,2026-01-10,,,tam.vo49@hvu.example
+S00923,Xu,Hanyu,徐涵宇,,,1986-04-02,PHY,academic,2015-05-14,2022-09-03,,hanyu.xu50@hvu.example
+S00924,Taylor,Patrick E,,,,1994-11-03,PHY,academic,2020-01-06,,0000-0000-4521-8004,patrick.taylor51@hvu.example
+S00925,Li,Minfang,李敏芳,,,1966-02-18,ADM,professional,2019-06-26,,,minfang.li52@hvu.example
+S00926,Tsui,Ho Ching,崔浩静,,,1988-06-06,CSC,professional,2018-09-04,,,ho.tsui53@hvu.example
+S00927,Peng,Hanyan,彭涵艳,,,1958-04-04,CHM,academic,2018-04-23,2021-10-13,0000-0000-3855-1845,hanyan.peng54@hvu.example
+S00928,Wong,Ling Tat,黄玲达,,,1963-07-26,EDU,academic,2022-11-21,2023-11-07,,ling.wong55@hvu.example
+S00929,Ingram,Tobias R,,,,1982-05-31,EDU,academic,2014-09-25,,,tobias.ingram56@hvu.example
+S00930,Chan,Ka Long,陈嘉朗,,,1987-01-01,LAN,academic,2017-10-03,,0000-0000-4055-5992,ka.chan57@hvu.example
+S00931,Wang,Yanzi,王艳子,,,1975-09-08,MTH,professional,2016-10-05,,,yanzi.wang58@hvu.example
+S00932,Lindqvist,Lucy D,,,,1971-08-21,EDU,academic,2016-09-16,,0000-0000-8299-2672,lucy.lindqvist59@hvu.example
+S00933,Evans,Matthew M,,,,1978-09-24,CHM,academic,2007-07-04,,0000-0000-1595-4422,matthew.evans60@hvu.example
+S00934,Rossi,Marco R,,,,1964-05-08,BIO,academic,2020-08-12,,0000-0000-3908-1531,marco.rossi61@hvu.example
+S00935,Law,Mei Long,罗美朗,,,1985-06-10,CHM,academic,2009-06-02,,,mei.law62@hvu.example
+S00936,Ng,Ching Ka,吴静嘉,,,1962-03-12,EDU,academic,2013-06-13,,0000-0000-0033-5039,ching.ng63@hvu.example
+S00937,Gallagher,Mark E,,,,1993-07-06,CHM,academic,2010-04-23,,0000-0000-5090-341X,mark.gallagher64@hvu.example
+S00938,Tran,Thi Bao,Trần Thị Bảo,,,1979-03-21,EDU,academic,2019-09-29,,,bao.tran65@hvu.example
+S00939,Evans,Oliver,,,,1995-01-02,ENG,professional,2025-05-24,,,oliver.evans66@hvu.example
+S00940,Lee,Tsz Yee,李子宜,,,1977-04-16,MED,academic,2022-07-04,,,tsz.lee67@hvu.example
+S00941,Tran,Thi Hung,Trần Thị Hùng,,,1990-10-12,MTH,academic,2014-09-14,,0000-0000-7606-3797,hung.tran68@hvu.example
+S00942,Ma,Haiyang,马海洋,,,1995-04-14,MTH,academic,2014-02-12,,,haiyang.ma69@hvu.example
+S00943,Yuen,Yan Yee,袁欣宜,,,1958-02-13,ENG,professional,2016-08-10,,,yan.yuen70@hvu.example
+S00944,Han,Dong-hyun,,,,1972-06-02,ENG,academic,2016-06-02,,,dong.han71@hvu.example
+S00945,Edwards,Isabel,,,,1986-05-04,ECO,professional,2005-08-25,,,isabel.edwards72@hvu.example
+S00946,Ma,Leigang,马磊刚,Karen,,1971-12-18,ENG,academic,2007-06-05,,,leigang.ma73@hvu.example
+S00947,Cheung,Siu Ling,张小玲,Jason,,1964-09-04,CHM,academic,2012-05-25,2016-12-03,0000-0000-4235-3729,siu.cheung74@hvu.example
+S00948,Turner,Andrew S,,,,1995-08-14,BIO,academic,2009-02-06,,0000-0000-1863-5072,andrew.turner75@hvu.example
+S00949,Ly,Quoc Linh,Lý Quốc Linh,,,1963-08-13,CSC,academic,2012-04-26,,0000-0000-1672-4952,linh.ly76@hvu.example
+S00950,Szeto,Man Mei,司徒文美,,,1983-04-20,EDU,academic,2023-12-03,,0000-0000-6596-2594,man.szeto77@hvu.example
+S00951,Wong,Kwok Wai,王国伟,Vincent,,1990-01-10,MTH,academic,2018-09-24,,,kwok.wong78@hvu.example
+S00952,Li,Fangyan,李芳燕,,,1959-05-22,CHM,professional,2013-11-25,,,fangyan.li79@hvu.example
+S00953,Walker,Oliver R,,,,1964-11-11,MED,academic,2018-12-16,,,oliver.walker80@hvu.example
+S00954,Costa,Jennifer S,,,,1975-02-18,CSC,academic,2016-08-15,,0000-0000-1476-3149,jennifer.costa81@hvu.example
+S00955,Huang,Gui,黄桂,,,1988-05-20,CHM,academic,2023-10-31,,0000-0000-1695-5750,gui.huang82@hvu.example
+S00956,Cheng,Po Wing,郑宝颖,Ada,,1960-02-22,LAN,academic,2026-06-18,,0000-0000-4073-5352,po.cheng83@hvu.example
+S00957,Lee,Yen-yang,李艳洋,,,1960-05-18,ADM,professional,2005-01-25,,,yen.lee84@hvu.example
+S00958,Xu,Yinghao,徐颖浩,,,1988-07-21,EDU,academic,2010-06-07,,,yinghao.xu85@hvu.example
+S00959,Law,Wing Yee,罗颖宜,Tony,,1982-11-06,PHY,professional,2018-12-30,,,wing.law86@hvu.example
+S00960,Situ,Yupeng,司徒玉鹏,,,1959-03-02,MTH,academic,2021-09-20,,0000-0000-1995-5756,yupeng.situ87@hvu.example
+S00961,Chiu,Man Hiu,赵敏晓,,,1990-02-03,MED,academic,2017-01-15,,0000-0000-1393-3433,man.chiu88@hvu.example
+S00962,Wu,Xuanjie,吴轩杰,,,1961-02-23,EDU,academic,2019-07-27,,0000-0000-9336-3062,xuanjie.wu89@hvu.example
+S00963,Xu,Nayu,徐娜玉,,,1987-06-05,CHM,academic,2012-08-17,2018-09-13,0000-0000-3045-3239,nayu.xu90@hvu.example
+S00964,Chan,Wai Yan,陈伟欣,Joyce,,1993-02-20,MTH,academic,2025-10-07,,,wai.chan91@hvu.example
+S00965,Ferrari,Lucy R,,,,1979-02-07,BIO,academic,2014-05-27,,,lucy.ferrari92@hvu.example
+S00966,Gallagher,Matthew,,,,1971-11-13,MTH,academic,2017-02-01,,0000-0000-9516-7807,matthew.gallagher93@hvu.example
+S00967,Dubois,Marco,,,,1965-02-15,ECO,academic,2007-12-26,,0000-0000-9620-741X,marco.dubois94@hvu.example
+S00968,Li,Yuyan,李雨燕,,,1965-03-08,BIO,professional,2009-09-12,,,yuyan.li95@hvu.example
+S00969,Kowalski,Elizabeth,,,,1963-06-03,ENG,academic,2022-12-23,,0000-0000-7105-8331,elizabeth.kowalski96@hvu.example
+S00970,Li,Jing,黎静,Grace,,1982-07-15,PHY,academic,2008-07-27,,,jing.li0@hvu.example
+S00971,Li,Yangfei,李洋飞,,,1978-02-27,CSC,academic,2008-01-17,,,yangfei.li1@hvu.example
+S00972,Novak,Ingrid B,,,,1989-08-30,EDU,academic,2018-03-23,,0000-0000-3358-4955,ingrid.novak2@hvu.example
+S00973,Oh,Hyun-woo,,,,1985-11-18,ADM,professional,2015-06-23,,,hyun.oh3@hvu.example
+S00974,Zhang,Weihui,张伟慧,,,1975-06-03,LAN,academic,2014-06-01,,,weihui.zhang4@hvu.example
+S00975,Doyle,Ingrid D,,,,1976-08-19,ENG,professional,2019-10-22,,,ingrid.doyle5@hvu.example
+S00976,Vaughan,Peter S,,,,1992-11-13,MED,academic,2005-06-12,,,peter.vaughan6@hvu.example
+S00977,Cheung,Man Ching,张敏晴,,,1978-10-02,CSC,academic,2022-05-31,,0000-0000-9977-9042,man.cheung7@hvu.example
+S00978,Chiu,Wah Cheuk,赵华卓,Irene,,1958-04-11,MTH,academic,2008-05-29,,0000-0000-3538-7744,wah.chiu8@hvu.example
+S00979,Peng,Yonygong,彭勇勇,,,1967-01-01,CSC,academic,2009-01-29,,,yongyong.peng9@hvu.example
+S00980,Zhang,Taojie,张涛杰,,,1988-02-10,CSC,academic,2023-04-20,2023-12-08,0000-0000-9229-339X,taojie.zhang10@hvu.example
+S00981,Martin,Sophie,,,,1984-09-20,MTH,academic,2017-05-01,2023-12-31,0000-0000-0983-4870,sophie.martin11@hvu.example
+S00982,Green,Christopher C,,,,1992-12-17,LAN,professional,2005-02-15,2018-06-16,,christopher.green12@hvu.example
+S00983,Lin,Xiayu,林霞雨,,,1982-02-21,ENG,academic,2005-10-03,,0000-0000-8176-4248,xiayu.lin13@hvu.example
+S00984,He,Taoyang,何涛洋,,,1987-04-08,EDU,professional,2025-07-09,,,taoyang.he14@hvu.example
+S00985,Chao,Ssu-han,赵思涵,,,1994-05-19,MED,academic,2013-10-24,,0000-0000-9610-6520,ssu.chao15@hvu.example
+S00986,Han,Fangwei,韩芳伟,,,1977-07-02,CSC,professional,2016-12-05,,,fangwei.han16@hvu.example
+S00987,Huang,Yubin,黄雨斌,,,1964-12-27,ENG,academic,2009-09-30,,,yubin.huang17@hvu.example
+S00988,Tang,Binzi,唐斌梓,,,1985-06-23,BIO,academic,2016-04-03,,0000-0000-2609-2434,binzi.tang18@hvu.example
+S00989,Kong,Ching Kwong,江静光,,,1958-07-15,ENG,academic,2015-12-17,,,ching.kong19@hvu.example
+S00990,Lin,Pengfang,林鹏芳,,,1980-07-27,MTH,academic,2026-02-20,,0000-0000-0595-1455,pengfang.lin20@hvu.example
+S00991,Costa,Elena,,,,1988-05-13,ECO,academic,2017-02-15,,0000-0000-7538-1152,elena.costa21@hvu.example
+S00992,Mak,Yiu Wing,麦耀颖,,,1958-10-27,MED,academic,2021-11-18,,,yiu.mak22@hvu.example
+S00993,Wang,Na-na,王娜娜,,,1964-08-08,EDU,professional,2014-02-24,,,na.wang23@hvu.example
+S00994,Eriksson,Sophie,,,,1976-08-21,CHM,academic,2010-08-01,,,sophie.eriksson24@hvu.example
+S00995,Hoang,Van Vy,Hoàng Văn Vy,,,1986-08-26,CHM,academic,2012-09-15,2017-09-25,0000-0000-3869-1258,vy.hoang25@hvu.example
+S00996,Wong,Chak Siu,王泽小,Irene,,1980-02-16,CHM,academic,2018-05-08,,,chak.wong26@hvu.example
+S00997,Vaughan,Mark E,,,,1986-05-15,BIO,academic,2012-06-18,,,mark.vaughan27@hvu.example
+S00998,Lee,Ling Sze,李玲思,,,1971-11-07,MTH,academic,2010-09-22,,,ling.lee28@hvu.example
+S00999,Turner,Margaret,,,,1966-10-31,ADM,professional,2007-05-06,,,margaret.turner29@hvu.example
+S01000,Yeung,Wing Chak,杨颖泽,Amy,,1992-03-19,ECO,academic,2006-06-17,,0000-0000-8737-817X,wing.yeung30@hvu.example
+S01001,Müller,Matthew,,,,1995-05-17,BIO,academic,2021-04-07,,0000-0000-3847-1909,matthew.muller31@hvu.example
+S01002,Feng,Kang-li,冯刚丽,Raymond,,1959-03-12,BIO,academic,2005-07-20,,,kang.feng32@hvu.example
+S01003,Chen,Leilei,陈磊磊,Raymond,,1975-08-01,BIO,academic,2006-02-17,,,leilei.chen33@hvu.example
+S01004,García,David M,,,,1993-07-01,PHY,academic,2024-10-22,,0000-0000-7328-1991,david.garcia34@hvu.example
+S01005,Wang,Sizi,王思子,,,1990-10-14,ECO,academic,2014-01-24,,0000-0000-4286-5062,sizi.wang35@hvu.example
+S01006,Chiu,Lai Tat,赵丽达,Winnie,,1971-03-28,ENG,academic,2013-06-03,,0000-0000-9423-879X,lai.chiu36@hvu.example
+S01007,Kaur,Paul S,,,,1989-09-01,LAN,academic,2025-12-27,,0000-0000-8543-932X,paul.kaur37@hvu.example
+S01008,Pang,Keung Hoi,彭强海,Sharon,,1994-04-23,EDU,academic,2006-04-23,2014-07-03,,keung.pang38@hvu.example
+S01009,Wong,Yee Ching,王宜静,,,1996-10-02,PHY,academic,2005-09-22,,,yee.wong39@hvu.example
+S01010,Chen,Sisi,陈思思,,,1991-08-05,PHY,academic,2023-04-13,,,sisi.chen40@hvu.example
+S01011,White,Katherine,,,,1985-01-27,CSC,academic,2018-11-16,,0000-0000-7220-525X,katherine.white41@hvu.example
+S01012,Shi,Lan,石兰,,,1963-02-24,ENG,academic,2013-09-04,,,lan.shi42@hvu.example
+S01013,Chiu,Sau Ka,赵秀家,Jason,,1966-12-27,MED,academic,2013-12-25,,0000-0000-9167-9127,sau.chiu43@hvu.example
+S01014,Tsui,Yan Hiu,崔欣晓,,,1994-09-14,ENG,academic,2009-07-27,,0000-0000-2312-8243,yan.tsui44@hvu.example
+S01015,Choi,Keung Wah,蔡强华,,,1968-03-06,BIO,academic,2025-01-12,,0000-0000-6308-8725,keung.choi45@hvu.example
+S01016,Oh,Hyun-woo,,,,1989-01-22,CSC,academic,2014-02-18,,0000-0000-4673-9231,hyun.oh46@hvu.example
+S01017,Moreau,Simon J,,,,1994-09-19,CSC,academic,2013-03-15,2024-02-28,,simon.moreau47@hvu.example
+S01018,Tian,Yijie,田怡杰,,,1980-10-18,LAN,academic,2005-01-16,,0000-0000-8730-682X,yijie.tian48@hvu.example
+S01019,Anderson,Alexander R,,,,1995-05-22,MED,academic,2021-03-15,,,alexander.anderson49@hvu.example
+S01020,Osborne,Elena A,,,,1985-02-16,MTH,academic,2024-01-29,,0000-0000-0093-1527,elena.osborne50@hvu.example
+S01021,Phan,Huu Lan,Phan Hữu Lan,,,1986-08-06,ADM,professional,2012-05-29,,,lan.phan51@hvu.example
+S01022,Xie,Fanghua,谢芳华,,,1969-03-05,MTH,professional,2019-11-04,,,fanghua.xie52@hvu.example
+S01023,Sung,Sze Ching,宋思晴,Winnie,,1961-06-27,MTH,professional,2023-02-25,,,sze.sung53@hvu.example
+S01024,Ka,Ling Kwong,贾玲光,Sharon,,1987-12-02,ECO,academic,2007-10-24,,,ling.ka54@hvu.example
+S01025,Kim,Bora,,,,1985-02-22,ADM,professional,2016-04-13,,,bora.kim55@hvu.example
+S01026,Tsao,Ming-p'ing,曹明平,,,1963-06-12,CHM,academic,2018-04-20,,0000-0000-4125-3689,ming.tsao56@hvu.example
+S01027,Green,Matthew D,,,,1989-03-08,MTH,professional,2023-08-29,2024-08-28,,matthew.green57@hvu.example
+S01028,Zheng,Binqi,郑斌琪,,,1978-10-22,EDU,professional,2021-06-24,,,binqi.zheng58@hvu.example
+S01029,Tang,Chia-hua,唐佳华,,,1985-03-06,ENG,academic,2007-07-28,,,chia.tang59@hvu.example
+S01030,Jung,Eun-ji,,,,1992-11-16,MED,professional,2009-06-06,,,eun.jung60@hvu.example
+S01031,Wu,Yuyun,吴宇云,,,1984-10-11,MED,academic,2013-07-10,,,yuyun.wu61@hvu.example
+S01032,Wong,Ting Chun,王婷振,,,1977-10-03,CSC,academic,2025-11-16,,0000-0000-6181-5909,ting.wong62@hvu.example
+S01033,Wong,Ching Hiu,王晴晓,,,1996-05-25,MTH,academic,2020-10-26,,0000-0000-5571-1847,ching.wong63@hvu.example
+S01034,Kaur,Michael,,,,1964-01-14,ECO,academic,2021-06-21,,0000-0000-2462-4046,michael.kaur64@hvu.example
+S01035,Müller,William,,,,1977-04-12,ENG,academic,2024-02-02,2025-08-03,,william.muller65@hvu.example
+S01036,Lee,Hye-jin,,,,1962-01-15,MTH,academic,2016-04-11,,,hye.lee66@hvu.example
+S01037,Shi,Peng,石鹏,,,1958-09-25,LAN,academic,2010-10-16,,,peng.shi67@hvu.example
+S01038,To,Mei Lai,杜美丽,,,1976-12-29,BIO,academic,2014-01-29,,,mei.to68@hvu.example
+S01039,Choi,Min-jun,,,,1988-12-18,EDU,academic,2020-01-20,,0000-0000-1667-3251,min.choi69@hvu.example
+S01040,Novak,Lucy,,,,1958-05-24,PHY,academic,2011-06-19,2022-08-05,0000-0000-4814-4266,lucy.novak70@hvu.example
+S01041,Carter,Julia E,,,,1994-04-18,MED,professional,2012-07-13,,,julia.carter71@hvu.example
+S01042,Li,Qigang,李琪刚,Winnie,,1986-11-28,ENG,academic,2015-08-19,,0000-0000-6847-967X,qigang.li72@hvu.example
+S01043,Yang,Mingqiang,杨明强,,,1985-05-15,ECO,professional,2012-03-31,,,mingqiang.yang73@hvu.example
+S01044,Fong,Yiu Ming,方耀明,Raymond,,1990-12-25,MTH,academic,2011-09-15,,0000-0000-5243-5496,yiu.fong74@hvu.example
+S01045,Nguyen,Quoc Huy,Nguyễn Quốc Huy,,,1973-03-14,ECO,academic,2013-07-12,2020-03-27,,huy.nguyen75@hvu.example
+S01046,To,Po Yiu,杜宝耀,Ada,,1985-01-14,MTH,academic,2006-01-26,,,po.to76@hvu.example
+S01047,Chu,Kang-chia,朱刚佳,,,1975-12-04,BIO,academic,2007-01-18,,0000-0000-2534-8549,kang.chu77@hvu.example
+S01048,Tian,Jialong,田佳龙,,,1996-04-16,BIO,academic,2011-09-08,,0000-0000-7683-4483,jialong.tian78@hvu.example
+S01049,Chan,Hoi Kin,陈海健,,,1962-11-18,BIO,professional,2024-10-22,,,hoi.chan79@hvu.example
+S01050,Kaur,Peter,,,,1996-12-23,EDU,academic,2012-03-10,,,peter.kaur80@hvu.example
+S01051,Xie,Pingjie,谢平杰,Cindy,,1993-10-09,ECO,professional,2026-06-20,,,pingjie.xie81@hvu.example
+S01052,Cheng,Hui,程慧,,,1994-05-10,ENG,academic,2010-03-10,,0000-0000-8167-9940,hui.cheng82@hvu.example
+S01053,Fischer,Daniel,,,,1975-03-04,CHM,academic,2008-09-29,2022-02-21,0000-0000-7108-8784,daniel.fischer83@hvu.example
+S01054,Zhong,Pingqi,钟平琪,,,1964-05-06,ECO,academic,2022-05-21,,0000-0000-4100-6055,pingqi.zhong84@hvu.example
+S01055,Kwok,Sze Yan,郭诗欣,Karen,,1994-10-10,ENG,academic,2011-11-11,,0000-0000-9381-7589,sze.kwok85@hvu.example
+S01056,Zheng,Taoying,郑涛颖,,,1964-03-13,LAN,academic,2007-08-10,,,taoying.zheng86@hvu.example
+S01057,Nguyen,Hoang Tam,Nguyễn Hoàng Tâm,,,1986-09-04,CHM,academic,2010-02-08,2025-02-01,,tam.nguyen87@hvu.example
+S01058,Dimitrov,Michael,,,,1981-09-01,MTH,professional,2015-11-24,,,michael.dimitrov88@hvu.example
+S01059,Wong,Ho Kwong,王浩光,Grace,,1986-07-31,MED,academic,2014-07-08,,,ho.wong89@hvu.example
+S01060,Rahman,Oliver,,,,1967-07-19,EDU,academic,2016-11-26,,0000-0000-8556-6484,oliver.rahman90@hvu.example
+S01061,Wong,Yan Hoi,王欣海,,,1960-02-14,MTH,academic,2010-12-17,,0000-0000-7578-3565,yan.wong91@hvu.example
+S01062,Wang,Xiugang,王秀刚,,,1988-02-02,ADM,professional,2022-12-27,,,xiugang.wang92@hvu.example
+S01063,Xie,Yangxuan,谢洋轩,,,1988-11-19,MED,academic,2018-04-20,2020-01-30,,yangxuan.xie93@hvu.example
+S01064,Thompson,Fiona L,,,,1987-09-07,BIO,academic,2009-04-27,,0000-0000-7113-1914,fiona.thompson94@hvu.example
+S01065,Jia,Ying,贾英,,,1971-05-06,MTH,academic,2009-02-11,2026-10-20,,ying.jia95@hvu.example
+S01066,Wang,Pingzi,王平梓,,,1974-07-27,ADM,professional,2011-08-24,,,pingzi.wang96@hvu.example
+S01067,Novak,Lucas C,,,,1967-03-27,CHM,professional,2008-03-09,,,lucas.novak0@hvu.example
+S01068,Li,Wen,李文,Amy,,1970-09-02,BIO,academic,2012-01-18,,0000-0000-6815-7398,wen.li1@hvu.example
+S01069,To,Chi Man,杜志文,,,1975-03-24,CHM,academic,2016-03-12,,,chi.to2@hvu.example
+S01070,Bennett,Andrew,,,,1959-12-05,ECO,academic,2005-03-16,,,andrew.bennett3@hvu.example
+S01071,Harris,Laura,,,,1959-10-03,ENG,academic,2016-06-25,2023-06-02,0000-0000-2892-8784,laura.harris4@hvu.example
+S01072,Guo,Hui,郭慧,,,1991-03-27,MED,academic,2014-05-15,,,hui.guo5@hvu.example
+S01073,Tam,Chun Wah,谭振华,,,1959-01-24,ADM,professional,2024-06-30,,,chun.tam6@hvu.example
+S01074,Li,Peng,李鹏,,,1993-09-18,ENG,academic,2015-04-03,,0000-0000-7903-8423,peng.li7@hvu.example
+S01075,Jung,Min-jun,,,,1981-07-14,MED,academic,2013-01-01,,0000-0000-6219-2045,min.jung8@hvu.example
+S01076,Ng,Ching Kam,吴静锦,,,1982-03-20,MTH,academic,2015-06-05,,0000-0000-8418-4302,ching.ng9@hvu.example
+S01077,Osborne,Robert,,,,1975-11-28,MTH,academic,2015-11-24,,0000-0000-7274-216X,robert.osborne10@hvu.example
+S01078,Yeung,Nga Siu,杨雅小,,,1983-10-07,ECO,academic,2011-05-19,,,nga.yeung11@hvu.example
+S01079,Wong,Chi Yan,王志欣,Joyce,,1966-03-17,EDU,professional,2011-04-10,2012-07-31,,chi.wong12@hvu.example
+S01080,Quinn,Marco,,,,1988-11-19,ECO,academic,2014-02-05,,0000-0000-5394-1526,marco.quinn13@hvu.example
+S01081,Zheng,Naxuan,郑娜轩,,,1993-07-07,ADM,professional,2022-04-17,2024-04-09,,naxuan.zheng14@hvu.example
+S01082,Sutherland,Daniel,,,,1977-12-30,MED,academic,2006-04-27,,0000-0000-9771-3728,daniel.sutherland15@hvu.example
+S01083,Huang,Longjian,黄龙建,,,1982-11-14,ECO,academic,2019-09-10,,,longjian.huang16@hvu.example
+S01084,Bauer,Julia D,,,,1958-04-27,MTH,academic,2017-12-11,,0000-0000-2550-0715,julia.bauer17@hvu.example
+S01085,Dimitrov,Victor,,,,1979-09-07,ADM,professional,2021-04-17,,,victor.dimitrov18@hvu.example
+S01086,Wu,Jiayu,吴嘉宇,,,1992-04-28,EDU,academic,2010-10-11,,0000-0000-3372-8111,jiayu.wu19@hvu.example
+S01087,He,Yanlong,何艳龙,,,1983-06-27,MTH,professional,2024-02-12,,,yanlong.he20@hvu.example
+S01088,Lee,Ting Sau,李婷秀,,,1960-06-15,ENG,academic,2010-02-20,,,ting.lee21@hvu.example
+S01089,Rossi,Grace,,,,1966-08-13,ADM,professional,2023-07-08,,,grace.rossi22@hvu.example
+S01090,Kowalski,Grace M,,,,1975-10-13,ADM,professional,2025-03-31,,,grace.kowalski23@hvu.example
+S01091,Hsiao,Fei-yu,萧飞宇,,,1975-02-22,CHM,academic,2025-04-11,2026-09-30,,fei.hsiao24@hvu.example
+S01092,Lu,Yonglong,陆勇龙,,,1962-11-07,ECO,academic,2019-02-24,,,yonglong.lu25@hvu.example
+S01093,Yoon,Hyun-woo,,,,1986-08-10,ECO,academic,2023-06-11,,0000-0000-5163-3917,hyun.yoon26@hvu.example
+S01094,Łukasik,Katherine,,,,1966-04-18,PHY,academic,2014-10-28,,0000-0000-1406-142X,katherine.ukasik27@hvu.example
+S01095,Chu,Kam Wai,朱锦伟,Sharon,,1992-10-18,CSC,professional,2021-03-28,2023-12-03,,kam.chu28@hvu.example
+S01096,Evans,Amelia E,,,,1982-11-16,PHY,professional,2005-05-05,,,amelia.evans29@hvu.example
+S01097,García,Anna,,,,1968-01-25,EDU,academic,2017-02-05,,,anna.garcia30@hvu.example
+S01098,Kaur,Sophie S,,,,1980-04-04,ECO,academic,2012-05-12,,0000-0000-9920-197X,sophie.kaur31@hvu.example
+S01099,Suen,Man Sze,孙敏诗,,,1986-12-25,BIO,academic,2018-09-28,,,man.suen32@hvu.example
+S01100,Brown,Claire,,,,1969-10-11,PHY,professional,2007-01-06,2007-07-26,,claire.brown33@hvu.example
+S01101,Hui,Ching Cheuk,许晴卓,,,1963-08-21,LAN,professional,2026-05-24,,,ching.hui34@hvu.example
+S01102,Liu,Jiafang,刘佳芳,,,1993-04-25,ADM,professional,2010-12-05,,,jiafang.liu35@hvu.example
+S01103,Teng,Kuei-hsiao,邓桂晓,Sharon,,1966-12-31,EDU,academic,2017-03-30,,0000-0000-9369-5219,kuei.teng36@hvu.example
+S01104,Costa,Oliver D,,,,1978-06-27,EDU,academic,2013-11-06,,0000-0000-5572-199X,oliver.costa37@hvu.example
+S01105,Li,Jiajun,李佳军,,,1971-01-21,ENG,academic,2021-02-12,,,jiajun.li38@hvu.example
+S01106,Thompson,Julia J,,,,1983-05-09,EDU,academic,2021-07-31,,0000-0000-8111-3859,julia.thompson39@hvu.example
+S01107,Ha,Wing Nga,夏颖雅,Ivan,,1975-01-09,ADM,professional,2012-02-17,,,wing.ha40@hvu.example
+S01108,Bennett,Katherine,,,,1976-02-12,ADM,professional,2024-10-06,,,katherine.bennett41@hvu.example
+S01109,Vu,Minh Hung,Vũ Minh Hùng,,,1970-11-06,MED,academic,2020-02-02,,0000-0000-7495-9522,hung.vu42@hvu.example
+S01110,Evans,Simon J,,,,1961-03-13,CHM,academic,2008-06-10,2018-02-21,,simon.evans43@hvu.example
+S01111,Liu,Jieyang,刘杰洋,,,1971-05-15,MTH,professional,2021-09-22,,,jieyang.liu44@hvu.example
+S01112,Li,Pengyu,李鹏玉,,,1964-06-16,CSC,academic,2022-01-27,,,pengyu.li45@hvu.example
+S01113,Yao,Hsuan-i,姚轩怡,,,1971-01-14,MTH,professional,2019-04-22,,,hsuan.yao46@hvu.example
+S01114,Clarke,Michael,,,,1972-09-17,CHM,professional,2011-04-02,,,michael.clarke47@hvu.example
+S01115,Zhao,Taogang,赵涛刚,,,1979-12-22,LAN,academic,2023-12-30,,,taogang.zhao48@hvu.example
+S01116,Zhang,Yuhui,张雨慧,,,1991-03-26,LAN,academic,2013-09-09,,,yuhui.zhang49@hvu.example
+S01117,Han,Ji-hoon,,,,1970-11-15,MTH,academic,2019-07-04,,,ji.han50@hvu.example
+S01118,Cheng,Po Keung,郑宝强,Cindy,,1976-09-08,BIO,professional,2018-01-02,,,po.cheng51@hvu.example
+S01119,Jin,Jiehui,金杰慧,,,1963-01-17,ENG,academic,2022-05-21,,0000-0000-7497-4095,jiehui.jin52@hvu.example
+S01120,Xiong,Jian,熊建,,,1970-11-21,ECO,professional,2025-01-05,,,jian.xiong53@hvu.example
+S01121,Ma,Ch'ao-ch'ao,马超超,Vincent,,1970-01-05,MTH,academic,2021-05-20,,,chao.ma54@hvu.example
+S01122,Lui,Sze Wah,吕思华,Eric,,1988-01-05,PHY,academic,2016-07-02,,,sze.lui55@hvu.example
+S01123,Wang,K'ai-hao,王凯浩,Alan,,1985-01-12,PHY,academic,2018-07-12,,0000-0000-3582-1926,kai.wang56@hvu.example
+S01124,Green,Mark S,,,,1967-11-11,ENG,professional,2021-05-30,,,mark.green57@hvu.example
+S01125,Wu,Ling Wai,胡玲伟,Joyce,,1995-04-05,MED,academic,2008-05-08,,,ling.wu58@hvu.example
+S01126,Wang,Guo,王国,,,1988-06-26,ECO,academic,2008-07-09,2010-12-06,,guo.wang59@hvu.example
+S01127,Cheung,Ting Tsz,张婷子,,,1990-05-30,ECO,academic,2006-08-17,,,ting.cheung60@hvu.example
+S01128,Fan,Yulan,范玉兰,,,1979-10-25,MTH,academic,2019-07-25,,,yulan.fan61@hvu.example
+S01129,Zhou,Nagang,周娜刚,,,1987-03-20,MTH,academic,2014-03-16,,0000-0000-4622-9565,nagang.zhou62@hvu.example
+S01130,Mercer,Elena,,,,1986-01-23,CHM,academic,2005-07-01,,0000-0000-6899-4196,elena.mercer63@hvu.example
+S01131,Lewis,Alexander D,,,,1959-07-07,EDU,academic,2008-06-13,,,alexander.lewis64@hvu.example
+S01132,Huang,Leina,黄磊娜,,,1971-12-22,MED,academic,2024-10-14,,0000-0000-3303-1533,leina.huang65@hvu.example
+S01133,Suen,Kin Ka,孙健家,Vivian,,1978-05-04,PHY,academic,2007-07-21,,0000-0000-8282-6885,kin.suen66@hvu.example
+S01134,Yoon,Bo-ra,,,,1984-03-19,CSC,academic,2022-04-03,,,bo.yoon67@hvu.example
+S01135,Shek,Keung Kam,石强锦,,,1965-10-18,MED,academic,2018-01-21,,0000-0000-6753-1122,keung.shek68@hvu.example
+S01136,Evans,Simon,,,,1982-11-30,CHM,academic,2021-11-27,,,simon.evans69@hvu.example
+S01137,Dang,Duc Lan,Đặng Đức Lan,,,1986-02-03,EDU,professional,2021-08-27,,,lan.dang70@hvu.example
+S01138,Suen,Po Ling,孙宝玲,,,1995-09-18,ADM,professional,2007-12-10,2012-11-28,,po.suen71@hvu.example
+S01139,Sung,Tan-kuo,宋丹国,,,1958-03-22,CHM,academic,2005-05-02,,,tan.sung72@hvu.example
+S01140,Cheung,Ting Lai,张婷丽,Kelvin,,1975-11-29,ECO,academic,2025-02-02,,0000-0000-1107-4110,ting.cheung73@hvu.example
+S01141,Lau,Wai Hiu,刘伟晓,,,1982-09-28,LAN,academic,2017-09-18,,,wai.lau74@hvu.example
+S01142,Zhong,Chao,钟超,,,1995-10-08,MED,academic,2008-05-29,,,chao.zhong75@hvu.example
+S01143,Teng,Ch'ao-tzu,邓超梓,,,1988-05-30,EDU,academic,2024-07-31,,0000-0000-5167-8680,chao.teng76@hvu.example
+S01144,Fischer,Laura R,,,,1993-03-21,CSC,academic,2013-06-11,,,laura.fischer77@hvu.example
+S01145,Ma,Longxuan,马龙轩,,,1961-06-15,ECO,professional,2018-08-24,2023-09-12,,longxuan.ma78@hvu.example
+S01146,Ng,Tin Wing,吴天颖,Karen,,1978-07-07,MTH,academic,2024-02-13,,,tin.ng79@hvu.example
+S01147,Hu,Feigui,胡飞桂,,,1996-05-22,EDU,academic,2015-08-08,,,feigui.hu80@hvu.example
+S01148,Su,Jiewei,苏杰伟,,,1973-08-04,EDU,professional,2011-01-03,,,jiewei.su81@hvu.example
+S01149,Zhao,Danyu,赵丹玉,,,1969-03-01,BIO,academic,2014-10-17,,,danyu.zhao82@hvu.example
+S01150,Wang,Ning-ch'i,王宁琪,,,1973-07-03,ADM,professional,2022-03-22,,,ning.wang83@hvu.example
+S01151,MacDonald,Helen,,,,1964-06-25,LAN,academic,2005-06-26,,0000-0000-4407-8660,helen.macdonald84@hvu.example
+S01152,Lam,Kin Chi,林健志,Ivan,,1965-06-29,ECO,professional,2022-09-30,,,kin.lam85@hvu.example
+S01153,Pan,Lung-hua,潘龙华,,,1981-08-09,LAN,academic,2025-08-11,2026-07-29,0000-0000-0000-6382,lung.pan86@hvu.example
+S01154,Zhang,Sijun,张思俊,,,1971-02-24,MED,professional,2023-01-30,,,sijun.zhang87@hvu.example
+S01155,Hall,Thomas M,,,,1973-01-23,CHM,academic,2013-06-24,,0000-0000-0574-6611,thomas.hall88@hvu.example
+S01156,Green,Christopher,,,,1972-05-20,BIO,academic,2012-08-01,,0000-0000-2995-0027,christopher.green89@hvu.example
+S01157,Han,Tae-yang,,,,1990-07-29,LAN,professional,2020-03-18,,,tae.han90@hvu.example
+S01158,Müller,Oliver,,,,1986-06-17,ENG,academic,2013-04-12,,0000-0000-2206-1649,oliver.muller91@hvu.example
+S01159,Zhang,Yihui,张怡慧,,,1967-11-29,ENG,academic,2024-04-09,,0000-0000-3068-4491,yihui.zhang92@hvu.example
+S01160,Yuan,Tingwen,袁婷文,,,1985-12-29,ENG,academic,2008-01-22,,0000-0000-2929-5982,tingwen.yuan93@hvu.example
+S01161,Dubois,Oliver A,,,,1980-01-22,MED,professional,2026-03-16,,,oliver.dubois94@hvu.example
+S01162,Rossi,Matthew S,,,,1974-02-18,ENG,academic,2024-12-05,,0000-0000-3765-9635,matthew.rossi95@hvu.example
+S01163,Sit,Chun Tak,薛振德,,,1989-10-30,EDU,academic,2017-06-16,,,chun.sit96@hvu.example
+S01164,Feng,Hsia-hai,冯霞海,,,1976-09-09,EDU,professional,2015-02-12,2019-03-09,,hsia.feng0@hvu.example
+S01165,Chou,Ch'ao-ssu,周超思,,,1971-06-25,CHM,academic,2019-02-23,,0000-0000-6158-0767,chao.chou1@hvu.example
+S01166,Jung,Eun-ji,,,,1978-02-28,MTH,academic,2009-07-03,,0000-0000-5779-288X,eun.jung2@hvu.example
+S01167,Nguyen,Huu Ha,Nguyễn Hữu Hà,,,1980-07-19,MTH,professional,2020-07-29,,,ha.nguyen3@hvu.example
+S01168,Lau,Sze Wai,刘思伟,,,1959-07-24,MTH,academic,2013-02-13,,0000-0000-2428-8505,sze.lau4@hvu.example
+S01169,Wang,Ningning,王宁宁,,,1989-11-22,LAN,academic,2012-01-26,,,ningning.wang5@hvu.example
+S01170,Yuen,Wing Ling,袁永玲,,,1963-07-02,CHM,professional,2024-11-23,,,wing.yuen6@hvu.example
+S01171,Kim,Chan-wook,,,,1968-06-23,CSC,academic,2007-05-11,,0000-0000-3230-7198,chan.kim7@hvu.example
+S01172,Novak,James,,,,1960-08-19,CSC,academic,2017-01-27,,,james.novak8@hvu.example
+S01173,Novak,Mark,,,,1971-05-14,CSC,academic,2013-08-17,,0000-0000-6890-8622,mark.novak9@hvu.example
+S01174,Lu,Hsuan-li,陆轩丽,,,1967-11-03,ECO,academic,2012-05-29,,,hsuan.lu10@hvu.example
+S01175,Mercer,Mark,,,,1995-10-10,ADM,professional,2018-04-16,,,mark.mercer11@hvu.example
+S01176,Hu,Qibin,胡琪斌,,,1988-04-07,MTH,academic,2017-04-15,,,qibin.hu12@hvu.example
+S01177,Xie,Yizi,谢怡梓,,,1974-05-14,ECO,professional,2010-03-02,2021-11-05,,yizi.xie13@hvu.example
+S01178,Cheung,Tat Ming,张达明,,,1994-06-02,MED,academic,2025-10-14,,,tat.cheung14@hvu.example
+S01179,Cao,Junting,曹俊婷,,,1995-06-09,MTH,academic,2013-06-10,,0000-0000-2499-9008,junting.cao15@hvu.example
+S01180,White,Simon,,,,1987-04-19,CHM,academic,2026-04-13,,,simon.white16@hvu.example
+S01181,Jia,Qiangfei,贾强飞,,,1991-10-07,ENG,academic,2010-09-14,,,qiangfei.jia17@hvu.example
+S01182,Jiang,Jianying,蒋建英,,,1983-02-10,ECO,professional,2014-03-29,2020-12-04,,jianying.jiang18@hvu.example
+S01183,Zhou,Lanhui,周兰慧,,,1982-09-08,PHY,academic,2010-07-15,2020-07-17,0000-0000-8233-1348,lanhui.zhou19@hvu.example
+S01184,Lei,Jiexiao,雷杰晓,,,1964-01-01,MED,academic,2018-06-15,,0000-0000-7325-0765,jiexiao.lei20@hvu.example
+S01185,Tin,Long Kam,田朗锦,,,1993-09-03,ENG,academic,2011-02-26,,,long.tin21@hvu.example
+S01186,Sit,Siu Tat,薛小达,,,1965-01-31,PHY,academic,2006-03-18,,0000-0000-8807-4346,siu.sit22@hvu.example
+S01187,Yang,Ying-tan,杨颖丹,Karen,,1972-11-23,ENG,academic,2015-11-05,2018-10-28,0000-0000-7336-2150,ying.yang23@hvu.example
+S01188,García,Michael J,,,,1962-11-11,ENG,academic,2012-07-18,,0000-0000-4751-8334,michael.garcia24@hvu.example
+S01189,Fang,Haoyan,方浩燕,,,1967-08-14,LAN,academic,2016-10-13,,,haoyan.fang25@hvu.example
+S01190,Pearce,William A,,,,1996-01-04,CHM,academic,2009-06-06,,,william.pearce26@hvu.example
+S01191,Laurent,Margaret,,,,1963-12-10,LAN,professional,2020-05-24,,,margaret.laurent27@hvu.example
+S01192,Guan,Yingying,关颖英,Ivan,,1960-11-09,ECO,professional,2009-12-15,,,yingying.guan28@hvu.example
+S01193,Ma,Jingli,马静丽,,,1975-12-03,MED,academic,2018-11-30,,,jingli.ma29@hvu.example
+S01194,Zhuang,Jieyan,庄杰燕,,,1969-03-18,EDU,academic,2013-03-23,,,jieyan.zhuang30@hvu.example
+S01195,Suen,Lai Wing,孙丽永,Vincent,,1987-01-14,CSC,professional,2015-01-14,,,lai.suen31@hvu.example
+S01196,Thompson,Sarah M,,,,1983-01-25,CSC,academic,2024-04-06,2025-10-03,0000-0000-6405-8173,sarah.thompson32@hvu.example
+S01197,Park,Yuna,,,,1983-08-06,ADM,professional,2023-03-10,,,yuna.park33@hvu.example
+S01198,Li,Wei,李伟,,,1976-08-02,LAN,academic,2016-09-17,,0000-0000-0805-4784,wei.li34@hvu.example
+S01199,Wong,Sze Ching,王思晴,Vivian,,1977-03-26,CHM,professional,2014-11-09,,,sze.wong35@hvu.example
+S01200,Do,Quoc Bao,Đỗ Quốc Bảo,,,1971-12-02,ECO,academic,2024-09-29,,0000-0000-4190-6440,bao.do36@hvu.example
+S01201,Fischer,Victor L,,,,1982-06-24,PHY,academic,2020-10-08,,,victor.fischer37@hvu.example
+S01202,Lui,Siu Man,雷小敏,Peter,,1958-01-02,EDU,academic,2021-06-29,,,siu.lui38@hvu.example
+S01203,Novak,Lucy,,,,1958-05-24,PHY,academic,2022-12-01,,,lucy.novak39@hvu.example
+S01204,Keane,Hannah,,,,1977-06-14,ECO,academic,2021-04-03,,,hannah.keane40@hvu.example
+S01205,Deng,Jianing,邓佳宁,,,1961-09-26,CHM,academic,2022-06-24,,,jianing.deng41@hvu.example
+S01206,Robinson,Jennifer,,,,1972-07-12,CSC,academic,2021-06-27,,,jennifer.robinson42@hvu.example
+S01207,Fischer,Daniel,,,,1975-03-04,CHM,academic,2023-03-26,,,daniel.fischer43@hvu.example
+S01208,Zhou,Lanhui,周兰慧,,,1982-09-08,PHY,academic,2021-01-14,,,lanhui.zhou44@hvu.example
+S01209,Wang,Binjia,王斌嘉,,,1987-12-18,MED,academic,2023-04-21,,,binjia.wang45@hvu.example
+S01210,Young,Isabel M,,,,1985-01-23,MTH,academic,2021-12-31,,,isabel.young46@hvu.example
+S01211,Tsui,Ho Sau,徐浩秀,,,1994-04-02,LAN,academic,2020-12-08,,,ho.tsui47@hvu.example
+S01212,Cheung,Ling Ho,张玲浩,,,1958-04-05,MED,academic,2020-09-13,,,ling.cheung48@hvu.example

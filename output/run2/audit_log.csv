@@ -1,0 +1,7 @@
+run,record_id,field,old_value,new_value,cause
+2,R001901,staff_link,,S00551,"HR name fields changed for S00551 (family_name, former_family_name)"
+2,R002379,staff_link,,S00551,"HR name fields changed for S00551 (family_name, former_family_name)"
+2,R002858,staff_link,OPEN,S00145,HR name fields changed for S00145 (given_name)
+2,R004564,staff_link,S00431,OPEN,department reference/code changed for S00431; department reference/code changed for S00712
+2,R004842,staff_link,,OPEN,research export corrected (orcid)
+2,R005223,staff_link,OPEN,S00551,"HR name fields changed for S00551 (family_name, former_family_name)"

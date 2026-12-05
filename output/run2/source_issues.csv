@@ -1,0 +1,46 @@
+run,issue,owner,ref,detail
+2,possible_duplicate_staff_id,HR,S00674|S01212,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S01183|S01208,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S00494|S01210,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S00171|S01204,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S00838|S01211,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S00687|S01205,Same name and date of birth on more than one staff ID (rehire?)
+2,identifier_conflict,Research office,R000500,"'Ming-Man Tan' -> identifier S00715, no name match"
+2,orcid_fails_check_digit,Research office,R000683,"0000-0000-4849-1277 on 'Huang, Zhibin' (likely a typo)"
+2,possible_duplicate_staff_id,HR,S00476|S01209,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S01053|S01207,Same name and date of birth on more than one staff ID (rehire?)
+2,identifier_conflict,Research office,R001022,"'Dan Liu' name -> S00439, identifier -> S00131"
+2,identifier_conflict,Research office,R001200,"'Ching-Ka Goh' -> identifier S00936, no name match"
+2,identifier_conflict,Research office,R001520,"'Lan-hua Ong' -> identifier S00063, no name match"
+2,orcid_fails_check_digit,Research office,R001537,0000-0000-8799-3326 on 'J. García' (likely a typo)
+2,identifier_conflict,Research office,R001648,"'Liu, Dan' name -> S00439, identifier -> S00229"
+2,possible_duplicate_staff_id,HR,S00792|S01202,Same name and date of birth on more than one staff ID (rehire?)
+2,identifier_conflict,Research office,R001924,"'Chang T'ao-chih' name -> S00879, identifier -> S01159"
+2,possible_duplicate_staff_id,HR,S00883|S01201,Same name and date of birth on more than one staff ID (rehire?)
+2,possible_duplicate_staff_id,HR,S01040|S01203,Same name and date of birth on more than one staff ID (rehire?)
+2,orcid_fails_check_digit,Research office,R002642,0000-0000-2080-0627 on 'Wong Mei Yan' (likely a typo)
+2,identifier_conflict,Research office,R002769,"'Dan Liu' name -> S00439, identifier -> S01071"
+2,identifier_conflict,Research office,R002954,"'Ka-Hiu Oei' -> identifier S00396, no name match"
+2,identifier_conflict,Research office,R002989,"'Yun Wang' name -> S00894, identifier -> S00894, S00215"
+2,identifier_conflict,Research office,R003219,"'M.-J. Han' name -> S00470, identifier -> S00167"
+2,identifier_conflict,Research office,R003229,"'Yu-chih Lie' -> identifier S00334, no name match"
+2,identifier_conflict,Research office,R003306,"'Liu Dan' name -> S00439, identifier -> S00941"
+2,orcid_fails_check_digit,Research office,R003326,0000-0000-0698-2062 on 'Thomas Łukasik' (likely a typo)
+2,identifier_conflict,Research office,R003428,"'Dan Liu' name -> S00439, identifier -> S01082"
+2,identifier_conflict,Research office,R003890,"'Liu, Dan' name -> S00439, identifier -> S00804"
+2,identifier_conflict,Research office,R004368,"'Taozhi Zhang' name -> S00879, identifier -> S00841"
+2,identifier_conflict,Research office,R004402,"'Dan Liu' name -> S00439, identifier -> S01093"
+2,identifier_conflict,Research office,R004594,"'D. Liu' name -> S00439, identifier -> S00336"
+2,identifier_conflict,Research office,R004842,"'Larua B. Turner' -> identifier S00865, no name match"
+2,identifier_conflict,Research office,R004864,"'Q.-Z. Zhagn' -> identifier S00743, no name match"
+2,identifier_conflict,Research office,R005198,"'Qiangna Goh' -> identifier S00081, no name match"
+2,identifier_conflict,Research office,R005261,"'Ting Hui-hsia' name -> S00182, identifier -> S00182, S00499"
+2,possible_duplicate_staff_id,HR,S00272|S01206,Same name and date of birth on more than one staff ID (rehire?)
+2,identifier_conflict,Research office,R005493,"'P. Nolna' -> identifier S00590, no name match"
+2,identifier_conflict,Research office,R005647,"'Chun-tzu Lie' -> identifier S01230, no name match"
+2,identifier_conflict,Research office,R005791,"'Ka-Long Tan' -> identifier S00930, no name match"
+2,stale_department_code,HR,S00023,Active staff still on MTH (retired code)
+2,stale_department_code,HR,S00131,Active staff still on CSC (retired code)
+2,stale_department_code,HR,S00416,Active staff still on CSC (retired code)
+2,stale_department_code,HR,S00490,Active staff still on MTH (retired code)
+2,stale_department_code,HR,S01032,Active staff still on CSC (retired code)

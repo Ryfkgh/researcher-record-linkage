@@ -1,0 +1,13 @@
+code,name,aliases,status,successor
+CSC,School of Computing,computing|computer science|dept of computer science|school of computing,retired,CMS
+MTH,School of Mathematics,mathematics|maths|dept of mathematics|school of mathematics,retired,CMS
+PHY,Department of Physics,physics|dept of physics|department of physics,active,
+CHM,Department of Chemistry,chemistry|dept of chemistry|department of chemistry,active,
+BIO,School of Life Sciences,life sciences|biology|school of life sciences,active,
+ECO,Department of Economics,economics|dept of economics|department of economics,active,
+EDU,Faculty of Education,education|faculty of education,active,
+MED,School of Medicine,medicine|school of medicine|faculty of medicine,active,
+ENG,Department of Civil Engineering,civil engineering|dept of civil engineering|department of civil engineering,active,
+LAN,School of Languages,languages|school of languages|linguistics,active,
+ADM,Registry and Administration,registry|administration,active,
+CMS,School of Computing and Mathematical Sciences,computing and mathematical sciences|school of computing and mathematical sciences|cms,active,

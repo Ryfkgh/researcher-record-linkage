@@ -1,0 +1,30 @@
+group,variant,note
+kor_lee,lee,"Korean 이: Lee, Yi, Rhee, Ri, Rhie"
+kor_lee,yi,
+kor_lee,rhee,
+kor_lee,ri,
+kor_lee,rhie,
+kor_park,park,"Korean 박: Park, Pak, Bak"
+kor_park,pak,
+kor_park,bak,
+kor_choi,choi,"Korean 최: Choi, Choe, Chey"
+kor_choi,choe,
+kor_choi,chey,
+kor_jung,jung,"Korean 정: Jung, Jeong, Chung, Joung"
+kor_jung,jeong,
+kor_jung,chung,
+kor_jung,joung,
+kor_kim,kim,"Korean 김: Kim, Gim"
+kor_kim,gim,
+kor_kang,kang,"Korean 강: Kang, Gang"
+kor_kang,gang,
+kor_cho,cho,"Korean 조: Cho, Jo, Joe"
+kor_cho,jo,
+kor_cho,joe,
+kor_yoon,yoon,"Korean 윤: Yoon, Yun"
+kor_yoon,yun,
+kor_shin,shin,"Korean 신: Shin, Sin"
+kor_shin,sin,
+kor_han,han,"Korean 한: Han"
+kor_oh,oh,"Korean 오: Oh, O"
+kor_oh,o,
